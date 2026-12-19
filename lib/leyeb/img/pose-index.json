@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "angleSectorCount": 16,
+  "sectorWidthDegrees": 22.5,
+  "datasetSha256": "08c73c373cbac40ae6aab4491daef51484f56c0313c567aa4a2e11327d3ad6dd",
+  "bins": {
+    "0": [
+      "eye_15",
+      "eye_18",
+      "eye_20",
+      "eye_27",
+      "eye_38",
+      "eye_65",
+      "eye_75",
+      "eye_109",
+      "eye_130",
+      "eye_131",
+      "eye_132",
+      "eye_139",
+      "eye_141"
+    ],
+    "1": [
+      "eye_16",
+      "eye_17",
+      "eye_37",
+      "eye_50",
+      "eye_67",
+      "eye_95",
+      "eye_98",
+      "eye_110",
+      "eye_129"
+    ],
+    "2": [
+      "eye_19",
+      "eye_36",
+      "eye_48",
+      "eye_54",
+      "eye_84",
+      "eye_91",
+      "eye_92",
+      "eye_94",
+      "eye_111",
+      "eye_125",
+      "eye_126",
+      "eye_127",
+      "eye_128"
+    ],
+    "3": [
+      "eye_26",
+      "eye_47",
+      "eye_66",
+      "eye_68",
+      "eye_89",
+      "eye_90",
+      "eye_93",
+      "eye_112",
+      "eye_122"
+    ],
+    "4": [
+      "eye_1",
+      "eye_25",
+      "eye_113",
+      "eye_114",
+      "eye_148"
+    ],
+    "5": [
+      "eye_10",
+      "eye_12",
+      "eye_35",
+      "eye_55",
+      "eye_59",
+      "eye_60",
+      "eye_70",
+      "eye_81",
+      "eye_116",
+      "eye_146",
+      "eye_147"
+    ],
+    "6": [
+      "eye_2",
+      "eye_6",
+      "eye_46",
+      "eye_49",
+      "eye_64",
+      "eye_69",
+      "eye_72",
+      "eye_73",
+      "eye_88",
+      "eye_99",
+      "eye_101",
+      "eye_115",
+      "eye_121",
+      "eye_149"
+    ],
+    "7": [
+      "eye_3",
+      "eye_4",
+      "eye_5",
+      "eye_24",
+      "eye_31",
+      "eye_56",
+      "eye_71",
+      "eye_77",
+      "eye_87",
+      "eye_102",
+      "eye_117",
+      "eye_118",
+      "eye_145"
+    ],
+    "8": [
+      "eye_7",
+      "eye_45",
+      "eye_58",
+      "eye_63",
+      "eye_76",
+      "eye_120",
+      "eye_143"
+    ],
+    "9": [
+      "eye_8",
+      "eye_23",
+      "eye_32",
+      "eye_43",
+      "eye_52",
+      "eye_53",
+      "eye_57",
+      "eye_62",
+      "eye_80",
+      "eye_85",
+      "eye_86",
+      "eye_103",
+      "eye_104",
+      "eye_105",
+      "eye_123",
+      "eye_124",
+      "eye_138"
+    ],
+    "10": [
+      "eye_9",
+      "eye_33",
+      "eye_41",
+      "eye_44",
+      "eye_83",
+      "eye_100",
+      "eye_106",
+      "eye_119",
+      "eye_137",
+      "eye_142"
+    ],
+    "11": [
+      "eye_22",
+      "eye_34",
+      "eye_136"
+    ],
+    "12": [
+      "eye_11",
+      "eye_30",
+      "eye_144",
+      "eye_150"
+    ],
+    "13": [
+      "eye_40",
+      "eye_61",
+      "eye_82",
+      "eye_135"
+    ],
+    "14": [
+      "eye_13",
+      "eye_29",
+      "eye_42",
+      "eye_51",
+      "eye_79",
+      "eye_107",
+      "eye_133",
+      "eye_134"
+    ],
+    "15": [
+      "eye_14",
+      "eye_21",
+      "eye_28",
+      "eye_39",
+      "eye_74",
+      "eye_78",
+      "eye_96",
+      "eye_97",
+      "eye_108",
+      "eye_140"
+    ]
+  },
+  "notes": "Bins are coarse preselection hints. The runtime still evaluates exact angular distance and gaze magnitude."
+}

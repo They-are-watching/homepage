@@ -1,0 +1,1281 @@
+{
+  "version": 1,
+  "assetType": "eye-library",
+  "imageFormat": "webp",
+  "imageQuality": 88,
+  "maxDimension": 1024,
+  "recordCount": 150,
+  "uniqueImageCount": 155,
+  "sourceImageBytes": 279809675,
+  "compiledImageBytes": 42135404,
+  "datasetSha256": "08c73c373cbac40ae6aab4491daef51484f56c0313c567aa4a2e11327d3ad6dd",
+  "lifecycleSequences": {
+    "spawn": [
+      "spawn/spawn0.png",
+      "spawn/spawn1.png",
+      "spawn/spawn2.png",
+      "spawn/spawn3.png",
+      "spawn/spawn4.png"
+    ]
+  },
+  "runtimeFiles": [
+    "eye-engine.js",
+    "eye-loader.js",
+    "eye-renderer.js",
+    "eye-system.js",
+    "index.js",
+    "README.md",
+    "LICENSE",
+    "ASSET-LICENSE.md",
+    "manifest.json",
+    "img/eyes.json",
+    "img/pose-index.json",
+    "img/spawn/spawn0.png",
+    "img/spawn/spawn1.png",
+    "img/spawn/spawn2.png",
+    "img/spawn/spawn3.png",
+    "img/spawn/spawn4.png"
+  ],
+  "assets": {
+    "eye/eye1.webp": {
+      "source": "eye/eye1.png",
+      "width": 1024,
+      "height": 513,
+      "source_width": 1693,
+      "source_height": 848,
+      "bytes": 198156
+    },
+    "eye/eye2.webp": {
+      "source": "eye/eye2.png",
+      "width": 1024,
+      "height": 590,
+      "source_width": 1532,
+      "source_height": 882,
+      "bytes": 245816
+    },
+    "eye/eye3.webp": {
+      "source": "eye/eye3.png",
+      "width": 1024,
+      "height": 613,
+      "source_width": 1682,
+      "source_height": 1007,
+      "bytes": 242246
+    },
+    "eye/eye4.webp": {
+      "source": "eye/eye4.png",
+      "width": 1024,
+      "height": 581,
+      "source_width": 1666,
+      "source_height": 945,
+      "bytes": 264492
+    },
+    "eye/eye5.webp": {
+      "source": "eye/eye5.png",
+      "width": 1024,
+      "height": 694,
+      "source_width": 1588,
+      "source_height": 1076,
+      "bytes": 320618
+    },
+    "eye/eye6.webp": {
+      "source": "eye/eye6.png",
+      "width": 1024,
+      "height": 652,
+      "source_width": 1707,
+      "source_height": 1087,
+      "bytes": 242790
+    },
+    "eye/eye7.webp": {
+      "source": "eye/eye7.png",
+      "width": 1024,
+      "height": 672,
+      "source_width": 1663,
+      "source_height": 1091,
+      "bytes": 251796
+    },
+    "eye/eye8.webp": {
+      "source": "eye/eye8.png",
+      "width": 1024,
+      "height": 576,
+      "source_width": 1608,
+      "source_height": 905,
+      "bytes": 210936
+    },
+    "eye/eye9.webp": {
+      "source": "eye/eye9.png",
+      "width": 1024,
+      "height": 673,
+      "source_width": 1650,
+      "source_height": 1084,
+      "bytes": 286778
+    },
+    "eye/eye10.webp": {
+      "source": "eye/eye10.png",
+      "width": 1024,
+      "height": 765,
+      "source_width": 1629,
+      "source_height": 1217,
+      "bytes": 278670
+    },
+    "eye/eye11.webp": {
+      "source": "eye/eye11.png",
+      "width": 1024,
+      "height": 713,
+      "source_width": 1634,
+      "source_height": 1138,
+      "bytes": 255336
+    },
+    "eye/eye12.webp": {
+      "source": "eye/eye12.png",
+      "width": 1024,
+      "height": 769,
+      "source_width": 1632,
+      "source_height": 1226,
+      "bytes": 292680
+    },
+    "eye/eye13.webp": {
+      "source": "eye/eye13.png",
+      "width": 1024,
+      "height": 674,
+      "source_width": 1511,
+      "source_height": 995,
+      "bytes": 256264
+    },
+    "eye/eye14.webp": {
+      "source": "eye/eye14.png",
+      "width": 1024,
+      "height": 699,
+      "source_width": 1669,
+      "source_height": 1139,
+      "bytes": 251432
+    },
+    "eye/eye15.webp": {
+      "source": "eye/eye15.png",
+      "width": 1024,
+      "height": 672,
+      "source_width": 1618,
+      "source_height": 1062,
+      "bytes": 255450
+    },
+    "eye/eye16.webp": {
+      "source": "eye/eye16.png",
+      "width": 1024,
+      "height": 667,
+      "source_width": 1611,
+      "source_height": 1050,
+      "bytes": 272258
+    },
+    "eye/eye17.webp": {
+      "source": "eye/eye17.png",
+      "width": 1024,
+      "height": 634,
+      "source_width": 1713,
+      "source_height": 1060,
+      "bytes": 273546
+    },
+    "eye/eye18.webp": {
+      "source": "eye/eye18.png",
+      "width": 1024,
+      "height": 613,
+      "source_width": 1657,
+      "source_height": 992,
+      "bytes": 261906
+    },
+    "eye/eye19.webp": {
+      "source": "eye/eye19.png",
+      "width": 1024,
+      "height": 562,
+      "source_width": 1690,
+      "source_height": 928,
+      "bytes": 255578
+    },
+    "eye/eye20.webp": {
+      "source": "eye/eye20.png",
+      "width": 1024,
+      "height": 746,
+      "source_width": 1800,
+      "source_height": 1312,
+      "bytes": 271946
+    },
+    "eye/eye21.webp": {
+      "source": "eye/eye21.png",
+      "width": 1024,
+      "height": 456,
+      "source_width": 1800,
+      "source_height": 802,
+      "bytes": 171572
+    },
+    "eye/eye22.webp": {
+      "source": "eye/eye22.png",
+      "width": 1024,
+      "height": 486,
+      "source_width": 1800,
+      "source_height": 854,
+      "bytes": 168796
+    },
+    "eye/eye23.webp": {
+      "source": "eye/eye23.png",
+      "width": 1024,
+      "height": 548,
+      "source_width": 1800,
+      "source_height": 963,
+      "bytes": 179154
+    },
+    "eye/eye24.webp": {
+      "source": "eye/eye24.png",
+      "width": 1024,
+      "height": 567,
+      "source_width": 1622,
+      "source_height": 898,
+      "bytes": 220366
+    },
+    "eye/eye25.webp": {
+      "source": "eye/eye25.png",
+      "width": 1024,
+      "height": 580,
+      "source_width": 1698,
+      "source_height": 961,
+      "bytes": 195406
+    },
+    "eye/eye26.webp": {
+      "source": "eye/eye26.png",
+      "width": 1024,
+      "height": 487,
+      "source_width": 1676,
+      "source_height": 797,
+      "bytes": 185708
+    },
+    "eye/eye27.webp": {
+      "source": "eye/eye27.png",
+      "width": 1024,
+      "height": 470,
+      "source_width": 1672,
+      "source_height": 768,
+      "bytes": 193340
+    },
+    "eye/eye28.webp": {
+      "source": "eye/eye28.png",
+      "width": 1024,
+      "height": 556,
+      "source_width": 1761,
+      "source_height": 957,
+      "bytes": 208312
+    },
+    "eye/eye29.webp": {
+      "source": "eye/eye29.png",
+      "width": 1024,
+      "height": 630,
+      "source_width": 1784,
+      "source_height": 1098,
+      "bytes": 186876
+    },
+    "eye/eye30.webp": {
+      "source": "eye/eye30.png",
+      "width": 1024,
+      "height": 589,
+      "source_width": 1759,
+      "source_height": 1011,
+      "bytes": 186512
+    },
+    "eye/eye31.webp": {
+      "source": "eye/eye31.png",
+      "width": 1024,
+      "height": 550,
+      "source_width": 1619,
+      "source_height": 869,
+      "bytes": 233584
+    },
+    "eye/eye32.webp": {
+      "source": "eye/eye32.png",
+      "width": 1024,
+      "height": 632,
+      "source_width": 1628,
+      "source_height": 1004,
+      "bytes": 220266
+    },
+    "eye/eye33.webp": {
+      "source": "eye/eye33.png",
+      "width": 1024,
+      "height": 628,
+      "source_width": 1715,
+      "source_height": 1051,
+      "bytes": 200198
+    },
+    "eye/eye34.webp": {
+      "source": "eye/eye34.png",
+      "width": 1024,
+      "height": 642,
+      "source_width": 1737,
+      "source_height": 1089,
+      "bytes": 201872
+    },
+    "eye/eye35.webp": {
+      "source": "eye/eye35.png",
+      "width": 1024,
+      "height": 506,
+      "source_width": 1569,
+      "source_height": 776,
+      "bytes": 240124
+    },
+    "eye/eye36.webp": {
+      "source": "eye/eye36.png",
+      "width": 1024,
+      "height": 506,
+      "source_width": 1630,
+      "source_height": 806,
+      "bytes": 195104
+    },
+    "eye/eye37.webp": {
+      "source": "eye/eye37.png",
+      "width": 1024,
+      "height": 522,
+      "source_width": 1652,
+      "source_height": 842,
+      "bytes": 203136
+    },
+    "eye/eye38.webp": {
+      "source": "eye/eye38.png",
+      "width": 1024,
+      "height": 612,
+      "source_width": 1617,
+      "source_height": 966,
+      "bytes": 225034
+    },
+    "eye/eye39.webp": {
+      "source": "eye/eye39.png",
+      "width": 1024,
+      "height": 544,
+      "source_width": 1698,
+      "source_height": 902,
+      "bytes": 197538
+    },
+    "eye/eye40.webp": {
+      "source": "eye/eye40.png",
+      "width": 1024,
+      "height": 561,
+      "source_width": 1759,
+      "source_height": 964,
+      "bytes": 186976
+    },
+    "eye/eye41.webp": {
+      "source": "eye/eye41.png",
+      "width": 1024,
+      "height": 564,
+      "source_width": 1648,
+      "source_height": 908,
+      "bytes": 217404
+    },
+    "eye/eye42.webp": {
+      "source": "eye/eye42.png",
+      "width": 1024,
+      "height": 628,
+      "source_width": 1587,
+      "source_height": 973,
+      "bytes": 213328
+    },
+    "eye/eye43.webp": {
+      "source": "eye/eye43.png",
+      "width": 1024,
+      "height": 699,
+      "source_width": 1692,
+      "source_height": 1155,
+      "bytes": 192346
+    },
+    "eye/eye44.webp": {
+      "source": "eye/eye44.png",
+      "width": 1024,
+      "height": 709,
+      "source_width": 1578,
+      "source_height": 1093,
+      "bytes": 255036
+    },
+    "eye/eye45.webp": {
+      "source": "eye/eye45.png",
+      "width": 1024,
+      "height": 657,
+      "source_width": 1714,
+      "source_height": 1100,
+      "bytes": 206958
+    },
+    "eye/eye46.webp": {
+      "source": "eye/eye46.png",
+      "width": 1024,
+      "height": 547,
+      "source_width": 1676,
+      "source_height": 895,
+      "bytes": 209676
+    },
+    "eye/eye47.webp": {
+      "source": "eye/eye47.png",
+      "width": 1024,
+      "height": 516,
+      "source_width": 1647,
+      "source_height": 830,
+      "bytes": 180810
+    },
+    "eye/eye48.webp": {
+      "source": "eye/eye48.png",
+      "width": 1024,
+      "height": 541,
+      "source_width": 1659,
+      "source_height": 877,
+      "bytes": 172614
+    },
+    "eye/eye49.webp": {
+      "source": "eye/eye49.png",
+      "width": 1024,
+      "height": 576,
+      "source_width": 1633,
+      "source_height": 919,
+      "bytes": 251418
+    },
+    "eye/eye50.webp": {
+      "source": "eye/eye50.png",
+      "width": 1024,
+      "height": 525,
+      "source_width": 1572,
+      "source_height": 806,
+      "bytes": 222092
+    },
+    "eye/eye51.webp": {
+      "source": "eye/eye51.png",
+      "width": 1024,
+      "height": 671,
+      "source_width": 1643,
+      "source_height": 1076,
+      "bytes": 213954
+    },
+    "eye/eye52.webp": {
+      "source": "eye/eye52.png",
+      "width": 1024,
+      "height": 645,
+      "source_width": 1650,
+      "source_height": 1039,
+      "bytes": 218410
+    },
+    "eye/eye53.webp": {
+      "source": "eye/eye53.png",
+      "width": 1024,
+      "height": 621,
+      "source_width": 1659,
+      "source_height": 1006,
+      "bytes": 209694
+    },
+    "eye/eye54.webp": {
+      "source": "eye/eye54.png",
+      "width": 1024,
+      "height": 592,
+      "source_width": 1751,
+      "source_height": 1013,
+      "bytes": 235318
+    },
+    "eye/eye55.webp": {
+      "source": "eye/eye55.png",
+      "width": 1024,
+      "height": 605,
+      "source_width": 1531,
+      "source_height": 904,
+      "bytes": 212578
+    },
+    "eye/eye56.webp": {
+      "source": "eye/eye56.png",
+      "width": 1024,
+      "height": 652,
+      "source_width": 1535,
+      "source_height": 978,
+      "bytes": 271980
+    },
+    "eye/eye57.webp": {
+      "source": "eye/eye57.png",
+      "width": 1024,
+      "height": 660,
+      "source_width": 1532,
+      "source_height": 988,
+      "bytes": 235740
+    },
+    "eye/eye58.webp": {
+      "source": "eye/eye58.png",
+      "width": 1024,
+      "height": 630,
+      "source_width": 1482,
+      "source_height": 912,
+      "bytes": 218762
+    },
+    "eye/eye59.webp": {
+      "source": "eye/eye59.png",
+      "width": 1024,
+      "height": 703,
+      "source_width": 1738,
+      "source_height": 1194,
+      "bytes": 199122
+    },
+    "eye/eye60.webp": {
+      "source": "eye/eye60.png",
+      "width": 1024,
+      "height": 762,
+      "source_width": 1530,
+      "source_height": 1138,
+      "bytes": 221156
+    },
+    "eye/eye61.webp": {
+      "source": "eye/eye61.png",
+      "width": 1024,
+      "height": 642,
+      "source_width": 1800,
+      "source_height": 1129,
+      "bytes": 221076
+    },
+    "eye/eye62.webp": {
+      "source": "eye/eye62.png",
+      "width": 1024,
+      "height": 707,
+      "source_width": 1740,
+      "source_height": 1201,
+      "bytes": 277314
+    },
+    "eye/eye63.webp": {
+      "source": "eye/eye63.png",
+      "width": 1024,
+      "height": 579,
+      "source_width": 1755,
+      "source_height": 993,
+      "bytes": 250806
+    },
+    "eye/eye64.webp": {
+      "source": "eye/eye64.png",
+      "width": 1024,
+      "height": 564,
+      "source_width": 1721,
+      "source_height": 948,
+      "bytes": 229452
+    },
+    "eye/eye65.webp": {
+      "source": "eye/eye65.png",
+      "width": 1024,
+      "height": 563,
+      "source_width": 1761,
+      "source_height": 969,
+      "bytes": 236354
+    },
+    "eye/eye66.webp": {
+      "source": "eye/eye66.png",
+      "width": 1024,
+      "height": 467,
+      "source_width": 1781,
+      "source_height": 813,
+      "bytes": 235358
+    },
+    "eye/eye67.webp": {
+      "source": "eye/eye67.png",
+      "width": 1024,
+      "height": 541,
+      "source_width": 1747,
+      "source_height": 923,
+      "bytes": 237428
+    },
+    "eye/eye68.webp": {
+      "source": "eye/eye68.png",
+      "width": 1024,
+      "height": 518,
+      "source_width": 1800,
+      "source_height": 911,
+      "bytes": 255708
+    },
+    "eye/eye69.webp": {
+      "source": "eye/eye69.png",
+      "width": 1024,
+      "height": 590,
+      "source_width": 1713,
+      "source_height": 987,
+      "bytes": 275862
+    },
+    "eye/eye70.webp": {
+      "source": "eye/eye70.png",
+      "width": 1024,
+      "height": 550,
+      "source_width": 1739,
+      "source_height": 934,
+      "bytes": 233728
+    },
+    "eye/eye71.webp": {
+      "source": "eye/eye71.png",
+      "width": 1024,
+      "height": 650,
+      "source_width": 1800,
+      "source_height": 1142,
+      "bytes": 278124
+    },
+    "eye/eye72.webp": {
+      "source": "eye/eye72.png",
+      "width": 1024,
+      "height": 541,
+      "source_width": 1782,
+      "source_height": 942,
+      "bytes": 218258
+    },
+    "eye/eye73.webp": {
+      "source": "eye/eye73.png",
+      "width": 1024,
+      "height": 650,
+      "source_width": 1747,
+      "source_height": 1109,
+      "bytes": 235574
+    },
+    "eye/eye74.webp": {
+      "source": "eye/eye74.png",
+      "width": 1024,
+      "height": 621,
+      "source_width": 1740,
+      "source_height": 1056,
+      "bytes": 246358
+    },
+    "eye/eye75.webp": {
+      "source": "eye/eye75.png",
+      "width": 1024,
+      "height": 628,
+      "source_width": 1719,
+      "source_height": 1055,
+      "bytes": 286892
+    },
+    "eye/eye76.webp": {
+      "source": "eye/eye76.png",
+      "width": 1024,
+      "height": 675,
+      "source_width": 1700,
+      "source_height": 1121,
+      "bytes": 295042
+    },
+    "eye/eye77.webp": {
+      "source": "eye/eye77.png",
+      "width": 1024,
+      "height": 620,
+      "source_width": 1733,
+      "source_height": 1049,
+      "bytes": 231850
+    },
+    "eye/eye78.webp": {
+      "source": "eye/eye78.png",
+      "width": 1024,
+      "height": 582,
+      "source_width": 1750,
+      "source_height": 994,
+      "bytes": 228648
+    },
+    "eye/eye79.webp": {
+      "source": "eye/eye79.png",
+      "width": 1024,
+      "height": 595,
+      "source_width": 1708,
+      "source_height": 992,
+      "bytes": 235404
+    },
+    "eye/eye80.webp": {
+      "source": "eye/eye80.png",
+      "width": 1024,
+      "height": 715,
+      "source_width": 1654,
+      "source_height": 1155,
+      "bytes": 259882
+    },
+    "eye/eye81.webp": {
+      "source": "eye/eye81.png",
+      "width": 1024,
+      "height": 597,
+      "source_width": 1654,
+      "source_height": 964,
+      "bytes": 252624
+    },
+    "eye/eye82.webp": {
+      "source": "eye/eye82.png",
+      "width": 1024,
+      "height": 662,
+      "source_width": 1672,
+      "source_height": 1081,
+      "bytes": 258846
+    },
+    "eye/eye83.webp": {
+      "source": "eye/eye83.png",
+      "width": 1024,
+      "height": 624,
+      "source_width": 1726,
+      "source_height": 1052,
+      "bytes": 224184
+    },
+    "eye/eye84.webp": {
+      "source": "eye/eye84.png",
+      "width": 1024,
+      "height": 563,
+      "source_width": 1709,
+      "source_height": 940,
+      "bytes": 241478
+    },
+    "eye/eye85.webp": {
+      "source": "eye/eye85.png",
+      "width": 1024,
+      "height": 606,
+      "source_width": 1735,
+      "source_height": 1026,
+      "bytes": 209600
+    },
+    "eye/eye86.webp": {
+      "source": "eye/eye86.png",
+      "width": 1024,
+      "height": 666,
+      "source_width": 1661,
+      "source_height": 1080,
+      "bytes": 232288
+    },
+    "eye/eye87.webp": {
+      "source": "eye/eye87.png",
+      "width": 1024,
+      "height": 662,
+      "source_width": 1728,
+      "source_height": 1117,
+      "bytes": 229188
+    },
+    "eye/eye88.webp": {
+      "source": "eye/eye88.png",
+      "width": 1024,
+      "height": 593,
+      "source_width": 1675,
+      "source_height": 970,
+      "bytes": 224640
+    },
+    "eye/eye89.webp": {
+      "source": "eye/eye89.png",
+      "width": 1024,
+      "height": 631,
+      "source_width": 1599,
+      "source_height": 986,
+      "bytes": 244480
+    },
+    "eye/eye90.webp": {
+      "source": "eye/eye90.png",
+      "width": 1024,
+      "height": 632,
+      "source_width": 1662,
+      "source_height": 1026,
+      "bytes": 300102
+    },
+    "eye/eye91.webp": {
+      "source": "eye/eye91.png",
+      "width": 1024,
+      "height": 585,
+      "source_width": 1800,
+      "source_height": 1029,
+      "bytes": 204266
+    },
+    "eye/eye92.webp": {
+      "source": "eye/eye92.png",
+      "width": 1024,
+      "height": 596,
+      "source_width": 1674,
+      "source_height": 974,
+      "bytes": 282078
+    },
+    "eye/eye93.webp": {
+      "source": "eye/eye93.png",
+      "width": 1024,
+      "height": 514,
+      "source_width": 1792,
+      "source_height": 900,
+      "bytes": 221534
+    },
+    "eye/eye94.webp": {
+      "source": "eye/eye94.png",
+      "width": 1024,
+      "height": 603,
+      "source_width": 1769,
+      "source_height": 1041,
+      "bytes": 282958
+    },
+    "eye/eye95.webp": {
+      "source": "eye/eye95.png",
+      "width": 1024,
+      "height": 544,
+      "source_width": 1800,
+      "source_height": 957,
+      "bytes": 236376
+    },
+    "eye/eye96.webp": {
+      "source": "eye/eye96.png",
+      "width": 1024,
+      "height": 576,
+      "source_width": 1672,
+      "source_height": 940,
+      "bytes": 230554
+    },
+    "eye/eye97.webp": {
+      "source": "eye/eye97.png",
+      "width": 1024,
+      "height": 686,
+      "source_width": 1637,
+      "source_height": 1096,
+      "bytes": 251260
+    },
+    "eye/eye98.webp": {
+      "source": "eye/eye98.png",
+      "width": 1024,
+      "height": 736,
+      "source_width": 1770,
+      "source_height": 1273,
+      "bytes": 310682
+    },
+    "eye/eye99.webp": {
+      "source": "eye/eye99.png",
+      "width": 1024,
+      "height": 819,
+      "source_width": 1691,
+      "source_height": 1352,
+      "bytes": 283832
+    },
+    "eye/eye100.webp": {
+      "source": "eye/eye100.png",
+      "width": 1024,
+      "height": 760,
+      "source_width": 1558,
+      "source_height": 1157,
+      "bytes": 302816
+    },
+    "eye/eye101.webp": {
+      "source": "eye/eye101.png",
+      "width": 1024,
+      "height": 687,
+      "source_width": 1501,
+      "source_height": 1007,
+      "bytes": 294314
+    },
+    "eye/eye102.webp": {
+      "source": "eye/eye102.png",
+      "width": 1024,
+      "height": 829,
+      "source_width": 1526,
+      "source_height": 1236,
+      "bytes": 293936
+    },
+    "eye/eye103.webp": {
+      "source": "eye/eye103.png",
+      "width": 1024,
+      "height": 696,
+      "source_width": 1669,
+      "source_height": 1134,
+      "bytes": 231064
+    },
+    "eye/eye104.webp": {
+      "source": "eye/eye104.png",
+      "width": 1024,
+      "height": 619,
+      "source_width": 1685,
+      "source_height": 1018,
+      "bytes": 226680
+    },
+    "eye/eye105.webp": {
+      "source": "eye/eye105.png",
+      "width": 1024,
+      "height": 640,
+      "source_width": 1777,
+      "source_height": 1111,
+      "bytes": 219462
+    },
+    "eye/eye106.webp": {
+      "source": "eye/eye106.png",
+      "width": 1024,
+      "height": 783,
+      "source_width": 1727,
+      "source_height": 1321,
+      "bytes": 262794
+    },
+    "eye/eye107.webp": {
+      "source": "eye/eye107.png",
+      "width": 1024,
+      "height": 724,
+      "source_width": 1695,
+      "source_height": 1199,
+      "bytes": 246588
+    },
+    "eye/eye108.webp": {
+      "source": "eye/eye108.png",
+      "width": 1024,
+      "height": 686,
+      "source_width": 1716,
+      "source_height": 1150,
+      "bytes": 239262
+    },
+    "eye/eye109.webp": {
+      "source": "eye/eye109.png",
+      "width": 1024,
+      "height": 766,
+      "source_width": 1653,
+      "source_height": 1236,
+      "bytes": 281130
+    },
+    "eye/eye110.webp": {
+      "source": "eye/eye110.png",
+      "width": 1024,
+      "height": 546,
+      "source_width": 1724,
+      "source_height": 919,
+      "bytes": 224880
+    },
+    "eye/eye111.webp": {
+      "source": "eye/eye111.png",
+      "width": 1024,
+      "height": 622,
+      "source_width": 1761,
+      "source_height": 1070,
+      "bytes": 261378
+    },
+    "eye/eye112.webp": {
+      "source": "eye/eye112.png",
+      "width": 1024,
+      "height": 791,
+      "source_width": 1685,
+      "source_height": 1301,
+      "bytes": 300802
+    },
+    "eye/eye113.webp": {
+      "source": "eye/eye113.png",
+      "width": 1024,
+      "height": 661,
+      "source_width": 1738,
+      "source_height": 1122,
+      "bytes": 287714
+    },
+    "eye/eye114.webp": {
+      "source": "eye/eye114.png",
+      "width": 1024,
+      "height": 543,
+      "source_width": 1781,
+      "source_height": 945,
+      "bytes": 229024
+    },
+    "eye/eye115.webp": {
+      "source": "eye/eye115.png",
+      "width": 1024,
+      "height": 489,
+      "source_width": 1724,
+      "source_height": 823,
+      "bytes": 194596
+    },
+    "eye/eye116.webp": {
+      "source": "eye/eye116.png",
+      "width": 1024,
+      "height": 596,
+      "source_width": 1800,
+      "source_height": 1047,
+      "bytes": 244346
+    },
+    "eye/eye117.webp": {
+      "source": "eye/eye117.png",
+      "width": 1024,
+      "height": 688,
+      "source_width": 1800,
+      "source_height": 1210,
+      "bytes": 301662
+    },
+    "eye/eye118.webp": {
+      "source": "eye/eye118.png",
+      "width": 1024,
+      "height": 750,
+      "source_width": 1724,
+      "source_height": 1262,
+      "bytes": 273910
+    },
+    "eye/eye119.webp": {
+      "source": "eye/eye119.png",
+      "width": 1024,
+      "height": 698,
+      "source_width": 1631,
+      "source_height": 1111,
+      "bytes": 242564
+    },
+    "eye/eye120.webp": {
+      "source": "eye/eye120.png",
+      "width": 1024,
+      "height": 819,
+      "source_width": 1629,
+      "source_height": 1303,
+      "bytes": 275352
+    },
+    "eye/eye121.webp": {
+      "source": "eye/eye121.png",
+      "width": 1024,
+      "height": 742,
+      "source_width": 1744,
+      "source_height": 1263,
+      "bytes": 283574
+    },
+    "eye/eye122.webp": {
+      "source": "eye/eye122.png",
+      "width": 1024,
+      "height": 846,
+      "source_width": 1731,
+      "source_height": 1430,
+      "bytes": 381868
+    },
+    "eye/eye123.webp": {
+      "source": "eye/eye123.png",
+      "width": 1024,
+      "height": 690,
+      "source_width": 1800,
+      "source_height": 1213,
+      "bytes": 289704
+    },
+    "eye/eye124.webp": {
+      "source": "eye/eye124.png",
+      "width": 1024,
+      "height": 724,
+      "source_width": 1800,
+      "source_height": 1273,
+      "bytes": 258188
+    },
+    "eye/eye125.webp": {
+      "source": "eye/eye125.png",
+      "width": 1024,
+      "height": 760,
+      "source_width": 1731,
+      "source_height": 1285,
+      "bytes": 285936
+    },
+    "eye/eye126.webp": {
+      "source": "eye/eye126.png",
+      "width": 1024,
+      "height": 725,
+      "source_width": 1555,
+      "source_height": 1101,
+      "bytes": 279890
+    },
+    "eye/eye127.webp": {
+      "source": "eye/eye127.png",
+      "width": 1024,
+      "height": 753,
+      "source_width": 1528,
+      "source_height": 1123,
+      "bytes": 311256
+    },
+    "eye/eye128.webp": {
+      "source": "eye/eye128.png",
+      "width": 1024,
+      "height": 716,
+      "source_width": 1493,
+      "source_height": 1044,
+      "bytes": 295988
+    },
+    "eye/eye129.webp": {
+      "source": "eye/eye129.png",
+      "width": 1024,
+      "height": 691,
+      "source_width": 1616,
+      "source_height": 1091,
+      "bytes": 280002
+    },
+    "eye/eye130.webp": {
+      "source": "eye/eye130.png",
+      "width": 1024,
+      "height": 670,
+      "source_width": 1682,
+      "source_height": 1100,
+      "bytes": 260012
+    },
+    "eye/eye131.webp": {
+      "source": "eye/eye131.png",
+      "width": 1024,
+      "height": 618,
+      "source_width": 1800,
+      "source_height": 1087,
+      "bytes": 216966
+    },
+    "eye/eye132.webp": {
+      "source": "eye/eye132.png",
+      "width": 1024,
+      "height": 592,
+      "source_width": 1800,
+      "source_height": 1041,
+      "bytes": 235890
+    },
+    "eye/eye133.webp": {
+      "source": "eye/eye133.png",
+      "width": 1024,
+      "height": 601,
+      "source_width": 1800,
+      "source_height": 1056,
+      "bytes": 210840
+    },
+    "eye/eye134.webp": {
+      "source": "eye/eye134.png",
+      "width": 1024,
+      "height": 759,
+      "source_width": 1699,
+      "source_height": 1260,
+      "bytes": 255882
+    },
+    "eye/eye135.webp": {
+      "source": "eye/eye135.png",
+      "width": 1024,
+      "height": 783,
+      "source_width": 1642,
+      "source_height": 1256,
+      "bytes": 277262
+    },
+    "eye/eye136.webp": {
+      "source": "eye/eye136.png",
+      "width": 1024,
+      "height": 779,
+      "source_width": 1720,
+      "source_height": 1309,
+      "bytes": 267702
+    },
+    "eye/eye137.webp": {
+      "source": "eye/eye137.png",
+      "width": 1024,
+      "height": 734,
+      "source_width": 1760,
+      "source_height": 1262,
+      "bytes": 240724
+    },
+    "eye/eye138.webp": {
+      "source": "eye/eye138.png",
+      "width": 1024,
+      "height": 728,
+      "source_width": 1800,
+      "source_height": 1279,
+      "bytes": 248484
+    },
+    "eye/eye139.webp": {
+      "source": "eye/eye139.png",
+      "width": 1024,
+      "height": 743,
+      "source_width": 1800,
+      "source_height": 1306,
+      "bytes": 252814
+    },
+    "eye/eye140.webp": {
+      "source": "eye/eye140.png",
+      "width": 1024,
+      "height": 676,
+      "source_width": 1759,
+      "source_height": 1161,
+      "bytes": 253170
+    },
+    "eye/eye141.webp": {
+      "source": "eye/eye141.png",
+      "width": 1024,
+      "height": 739,
+      "source_width": 1800,
+      "source_height": 1299,
+      "bytes": 277030
+    },
+    "eye/eye142.webp": {
+      "source": "eye/eye142.png",
+      "width": 1024,
+      "height": 790,
+      "source_width": 1800,
+      "source_height": 1389,
+      "bytes": 308536
+    },
+    "eye/eye143.webp": {
+      "source": "eye/eye143.png",
+      "width": 1024,
+      "height": 717,
+      "source_width": 1800,
+      "source_height": 1260,
+      "bytes": 290184
+    },
+    "eye/eye144.webp": {
+      "source": "eye/eye144.png",
+      "width": 1024,
+      "height": 721,
+      "source_width": 1800,
+      "source_height": 1267,
+      "bytes": 281212
+    },
+    "eye/eye145.webp": {
+      "source": "eye/eye145.png",
+      "width": 1024,
+      "height": 743,
+      "source_width": 1800,
+      "source_height": 1306,
+      "bytes": 262544
+    },
+    "eye/eye146.webp": {
+      "source": "eye/eye146.png",
+      "width": 1024,
+      "height": 777,
+      "source_width": 1800,
+      "source_height": 1365,
+      "bytes": 308316
+    },
+    "eye/eye147.webp": {
+      "source": "eye/eye147.png",
+      "width": 1024,
+      "height": 776,
+      "source_width": 1800,
+      "source_height": 1364,
+      "bytes": 320570
+    },
+    "eye/eye148.webp": {
+      "source": "eye/eye148.png",
+      "width": 1024,
+      "height": 926,
+      "source_width": 1800,
+      "source_height": 1628,
+      "bytes": 344570
+    },
+    "eye/eye149.webp": {
+      "source": "eye/eye149.png",
+      "width": 1024,
+      "height": 854,
+      "source_width": 1722,
+      "source_height": 1436,
+      "bytes": 295512
+    },
+    "eye/eye150.webp": {
+      "source": "eye/eye150.png",
+      "width": 1024,
+      "height": 693,
+      "source_width": 1674,
+      "source_height": 1133,
+      "bytes": 257208
+    },
+    "spawn/spawn0.png": {
+      "source": "spawn/spawn0.png",
+      "width": 1800,
+      "height": 911,
+      "source_width": 1800,
+      "source_height": 911,
+      "bytes": 1001818
+    },
+    "spawn/spawn1.png": {
+      "source": "spawn/spawn1.png",
+      "width": 1747,
+      "height": 923,
+      "source_width": 1747,
+      "source_height": 923,
+      "bytes": 1094656
+    },
+    "spawn/spawn2.png": {
+      "source": "spawn/spawn2.png",
+      "width": 1751,
+      "height": 1013,
+      "source_width": 1751,
+      "source_height": 1013,
+      "bytes": 824719
+    },
+    "spawn/spawn3.png": {
+      "source": "spawn/spawn3.png",
+      "width": 1611,
+      "height": 1050,
+      "source_width": 1611,
+      "source_height": 1050,
+      "bytes": 1040992
+    },
+    "spawn/spawn4.png": {
+      "source": "spawn/spawn4.png",
+      "width": 1632,
+      "height": 1226,
+      "source_width": 1632,
+      "source_height": 1226,
+      "bytes": 1170059
+    }
+  }
+}

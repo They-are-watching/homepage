@@ -1,0 +1,3152 @@
+[
+  {
+    "id": "eye_1",
+    "src": "eye/eye1.webp",
+    "pupil": [
+      0.522945,
+      0.430025
+    ],
+    "gaze": [
+      0.449012,
+      0.695929
+    ],
+    "openness": 0.2,
+    "vector": [
+      -0.073933,
+      0.265904
+    ],
+    "angleDeg": 105.5383,
+    "magnitude": 0.275991,
+    "directionBin": 4,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_2",
+    "src": "eye/eye2.webp",
+    "pupil": [
+      0.527106,
+      0.492366
+    ],
+    "gaze": [
+      0.148352,
+      0.694656
+    ],
+    "openness": 0.4,
+    "vector": [
+      -0.378754,
+      0.20229
+    ],
+    "angleDeg": 151.8936,
+    "magnitude": 0.42939,
+    "directionBin": 6,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_3",
+    "src": "eye/eye3.webp",
+    "pupil": [
+      0.53811,
+      0.479644
+    ],
+    "gaze": [
+      0.016768,
+      0.631043
+    ],
+    "openness": 0.35,
+    "vector": [
+      -0.521342,
+      0.151399
+    ],
+    "angleDeg": 163.8066,
+    "magnitude": 0.54288,
+    "directionBin": 7,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_4",
+    "src": "eye/eye4.webp",
+    "pupil": [
+      0.462455,
+      0.503817
+    ],
+    "gaze": [
+      0.023466,
+      0.670483
+    ],
+    "openness": 0.8,
+    "vector": [
+      -0.438989,
+      0.166666
+    ],
+    "angleDeg": 159.2103,
+    "magnitude": 0.469562,
+    "directionBin": 7,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_5",
+    "src": "eye/eye5.webp",
+    "pupil": [
+      0.496552,
+      0.501272
+    ],
+    "gaze": [
+      0.008621,
+      0.552163
+    ],
+    "openness": 0.65,
+    "vector": [
+      -0.487931,
+      0.050891
+    ],
+    "angleDeg": 174.0456,
+    "magnitude": 0.490578,
+    "directionBin": 7,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_6",
+    "src": "eye/eye6.webp",
+    "pupil": [
+      0.524311,
+      0.468193
+    ],
+    "gaze": [
+      0.220421,
+      0.660305
+    ],
+    "openness": 0.75,
+    "vector": [
+      -0.30389,
+      0.192112
+    ],
+    "angleDeg": 147.6999,
+    "magnitude": 0.359522,
+    "directionBin": 6,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_7",
+    "src": "eye/eye7.webp",
+    "pupil": [
+      0.535058,
+      0.524173
+    ],
+    "gaze": [
+      0.053422,
+      0.391858
+    ],
+    "openness": 0.8,
+    "vector": [
+      -0.481636,
+      -0.132315
+    ],
+    "angleDeg": 195.3613,
+    "magnitude": 0.49948,
+    "directionBin": 8,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_8",
+    "src": "eye/eye8.webp",
+    "pupil": [
+      0.512894,
+      0.585242
+    ],
+    "gaze": [
+      0.07235,
+      0.204835
+    ],
+    "openness": 0.9,
+    "vector": [
+      -0.440544,
+      -0.380407
+    ],
+    "angleDeg": 220.8104,
+    "magnitude": 0.582055,
+    "directionBin": 9,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_9",
+    "src": "eye/eye9.webp",
+    "pupil": [
+      0.479933,
+      0.642494
+    ],
+    "gaze": [
+      0.182274,
+      0.06743
+    ],
+    "openness": 0.9,
+    "vector": [
+      -0.297659,
+      -0.575064
+    ],
+    "angleDeg": 242.6335,
+    "magnitude": 0.647533,
+    "directionBin": 10,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_10",
+    "src": "eye/eye10.webp",
+    "pupil": [
+      0.51616,
+      0.577608
+    ],
+    "gaze": [
+      0.498099,
+      0.605598
+    ],
+    "openness": 1.0,
+    "vector": [
+      -0.018061,
+      0.02799
+    ],
+    "angleDeg": 122.8328,
+    "magnitude": 0.033311,
+    "directionBin": 5,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_11",
+    "src": "eye/eye11.webp",
+    "pupil": [
+      0.484929,
+      0.544529
+    ],
+    "gaze": [
+      0.539007,
+      0.377863
+    ],
+    "openness": 0.8,
+    "vector": [
+      0.054078,
+      -0.166666
+    ],
+    "angleDeg": 287.9767,
+    "magnitude": 0.17522,
+    "directionBin": 12,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_12",
+    "src": "eye/eye12.webp",
+    "pupil": [
+      0.501912,
+      0.515267
+    ],
+    "gaze": [
+      0.478967,
+      0.566158
+    ],
+    "openness": 0.85,
+    "vector": [
+      -0.022945,
+      0.050891
+    ],
+    "angleDeg": 114.269,
+    "magnitude": 0.055824,
+    "directionBin": 5,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_13",
+    "src": "eye/eye13.webp",
+    "pupil": [
+      0.496647,
+      0.538168
+    ],
+    "gaze": [
+      0.667645,
+      0.39313
+    ],
+    "openness": 0.85,
+    "vector": [
+      0.170998,
+      -0.145038
+    ],
+    "angleDeg": 319.6959,
+    "magnitude": 0.224224,
+    "directionBin": 14,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_14",
+    "src": "eye/eye14.webp",
+    "pupil": [
+      0.526064,
+      0.517812
+    ],
+    "gaze": [
+      0.674631,
+      0.473282
+    ],
+    "openness": 0.75,
+    "vector": [
+      0.148567,
+      -0.04453
+    ],
+    "angleDeg": 343.3149,
+    "magnitude": 0.155097,
+    "directionBin": 15,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_15",
+    "src": "eye/eye15.webp",
+    "pupil": [
+      0.503342,
+      0.478372
+    ],
+    "gaze": [
+      0.729741,
+      0.540712
+    ],
+    "openness": 0.6,
+    "vector": [
+      0.226399,
+      0.06234
+    ],
+    "angleDeg": 15.3951,
+    "magnitude": 0.234825,
+    "directionBin": 0,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_16",
+    "src": "eye/eye16.webp",
+    "pupil": [
+      0.466805,
+      0.43257
+    ],
+    "gaze": [
+      0.588797,
+      0.538168
+    ],
+    "openness": 0.45,
+    "vector": [
+      0.121992,
+      0.105598
+    ],
+    "angleDeg": 40.8799,
+    "magnitude": 0.161347,
+    "directionBin": 1,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_17",
+    "src": "eye/eye17.webp",
+    "pupil": [
+      0.531496,
+      0.496183
+    ],
+    "gaze": [
+      0.651969,
+      0.599237
+    ],
+    "openness": 0.3,
+    "vector": [
+      0.120473,
+      0.103054
+    ],
+    "angleDeg": 40.5441,
+    "magnitude": 0.158537,
+    "directionBin": 1,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_18",
+    "src": "eye/eye18.webp",
+    "pupil": [
+      0.527439,
+      0.461832
+    ],
+    "gaze": [
+      0.834604,
+      0.563613
+    ],
+    "openness": 0.75,
+    "vector": [
+      0.307165,
+      0.101781
+    ],
+    "angleDeg": 18.3329,
+    "magnitude": 0.323589,
+    "directionBin": 0,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_19",
+    "src": "eye/eye19.webp",
+    "pupil": [
+      0.48812,
+      0.451654
+    ],
+    "gaze": [
+      0.626485,
+      0.71883
+    ],
+    "openness": 0.8,
+    "vector": [
+      0.138365,
+      0.267176
+    ],
+    "angleDeg": 62.6213,
+    "magnitude": 0.300879,
+    "directionBin": 2,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_20",
+    "src": "eye/eye20.webp",
+    "pupil": [
+      0.427644,
+      0.508906
+    ],
+    "gaze": [
+      0.619666,
+      0.534351
+    ],
+    "openness": 0.55,
+    "vector": [
+      0.192022,
+      0.025445
+    ],
+    "angleDeg": 7.5483,
+    "magnitude": 0.193701,
+    "directionBin": 0,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_21",
+    "src": "eye/eye21.webp",
+    "pupil": [
+      0.514739,
+      0.441476
+    ],
+    "gaze": [
+      0.637188,
+      0.423664
+    ],
+    "openness": 0.3,
+    "vector": [
+      0.122449,
+      -0.017812
+    ],
+    "angleDeg": 351.7235,
+    "magnitude": 0.123738,
+    "directionBin": 15,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_22",
+    "src": "eye/eye22.webp",
+    "pupil": [
+      0.541667,
+      0.526718
+    ],
+    "gaze": [
+      0.486111,
+      0.328244
+    ],
+    "openness": 0.65,
+    "vector": [
+      -0.055556,
+      -0.198474
+    ],
+    "angleDeg": 254.3622,
+    "magnitude": 0.206103,
+    "directionBin": 11,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_23",
+    "src": "eye/eye23.webp",
+    "pupil": [
+      0.51838,
+      0.455471
+    ],
+    "gaze": [
+      0.382233,
+      0.324427
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.136147,
+      -0.131044
+    ],
+    "angleDeg": 223.9059,
+    "magnitude": 0.188967,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_24",
+    "src": "eye/eye24.webp",
+    "pupil": [
+      0.499295,
+      0.487277
+    ],
+    "gaze": [
+      0.294926,
+      0.52799
+    ],
+    "openness": 0.6,
+    "vector": [
+      -0.204369,
+      0.040713
+    ],
+    "angleDeg": 168.7334,
+    "magnitude": 0.208385,
+    "directionBin": 7,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_25",
+    "src": "eye/eye25.webp",
+    "pupil": [
+      0.476225,
+      0.368957
+    ],
+    "gaze": [
+      0.435879,
+      0.549618
+    ],
+    "openness": 0.05,
+    "vector": [
+      -0.040346,
+      0.180661
+    ],
+    "angleDeg": 102.589,
+    "magnitude": 0.185111,
+    "directionBin": 4,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_26",
+    "src": "eye/eye26.webp",
+    "pupil": [
+      0.476392,
+      0.381679
+    ],
+    "gaze": [
+      0.540557,
+      0.653944
+    ],
+    "openness": 0.0,
+    "vector": [
+      0.064165,
+      0.272265
+    ],
+    "angleDeg": 76.739,
+    "magnitude": 0.279724,
+    "directionBin": 3,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_27",
+    "src": "eye/eye27.webp",
+    "pupil": [
+      0.479665,
+      0.466146
+    ],
+    "gaze": [
+      0.651914,
+      0.535156
+    ],
+    "openness": 0.25,
+    "vector": [
+      0.172249,
+      0.06901
+    ],
+    "angleDeg": 21.8331,
+    "magnitude": 0.185559,
+    "directionBin": 0,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_28",
+    "src": "eye/eye28.webp",
+    "pupil": [
+      0.482019,
+      0.438931
+    ],
+    "gaze": [
+      0.615491,
+      0.389313
+    ],
+    "openness": 0.55,
+    "vector": [
+      0.133472,
+      -0.049618
+    ],
+    "angleDeg": 339.6075,
+    "magnitude": 0.142396,
+    "directionBin": 15,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_29",
+    "src": "eye/eye29.webp",
+    "pupil": [
+      0.492952,
+      0.544529
+    ],
+    "gaze": [
+      0.640955,
+      0.405852
+    ],
+    "openness": 0.8,
+    "vector": [
+      0.148003,
+      -0.138677
+    ],
+    "angleDeg": 316.8632,
+    "magnitude": 0.202821,
+    "directionBin": 14,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_30",
+    "src": "eye/eye30.webp",
+    "pupil": [
+      0.522677,
+      0.585242
+    ],
+    "gaze": [
+      0.551939,
+      0.330789
+    ],
+    "openness": 0.75,
+    "vector": [
+      0.029262,
+      -0.254453
+    ],
+    "angleDeg": 276.5602,
+    "magnitude": 0.25613,
+    "directionBin": 12,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_31",
+    "src": "eye/eye31.webp",
+    "pupil": [
+      0.503415,
+      0.445293
+    ],
+    "gaze": [
+      0.293033,
+      0.505089
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.210382,
+      0.059796
+    ],
+    "angleDeg": 164.1335,
+    "magnitude": 0.218715,
+    "directionBin": 7,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_32",
+    "src": "eye/eye32.webp",
+    "pupil": [
+      0.500785,
+      0.496183
+    ],
+    "gaze": [
+      0.301413,
+      0.389313
+    ],
+    "openness": 0.55,
+    "vector": [
+      -0.199372,
+      -0.10687
+    ],
+    "angleDeg": 208.1928,
+    "magnitude": 0.226209,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_33",
+    "src": "eye/eye33.webp",
+    "pupil": [
+      0.483619,
+      0.536896
+    ],
+    "gaze": [
+      0.364275,
+      0.311705
+    ],
+    "openness": 0.5,
+    "vector": [
+      -0.119344,
+      -0.225191
+    ],
+    "angleDeg": 242.0778,
+    "magnitude": 0.254861,
+    "directionBin": 10,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_34",
+    "src": "eye/eye34.webp",
+    "pupil": [
+      0.507183,
+      0.575064
+    ],
+    "gaze": [
+      0.489625,
+      0.295165
+    ],
+    "openness": 0.65,
+    "vector": [
+      -0.017558,
+      -0.279899
+    ],
+    "angleDeg": 266.4106,
+    "magnitude": 0.280449,
+    "directionBin": 11,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_35",
+    "src": "eye/eye35.webp",
+    "pupil": [
+      0.501912,
+      0.340206
+    ],
+    "gaze": [
+      0.369981,
+      0.525773
+    ],
+    "openness": 0.2,
+    "vector": [
+      -0.131931,
+      0.185567
+    ],
+    "angleDeg": 125.4114,
+    "magnitude": 0.227686,
+    "directionBin": 5,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_36",
+    "src": "eye/eye36.webp",
+    "pupil": [
+      0.487413,
+      0.399491
+    ],
+    "gaze": [
+      0.578666,
+      0.591603
+    ],
+    "openness": 0.2,
+    "vector": [
+      0.091253,
+      0.192112
+    ],
+    "angleDeg": 64.5923,
+    "magnitude": 0.212683,
+    "directionBin": 2,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_37",
+    "src": "eye/eye37.webp",
+    "pupil": [
+      0.479248,
+      0.419847
+    ],
+    "gaze": [
+      0.639429,
+      0.524173
+    ],
+    "openness": 0.25,
+    "vector": [
+      0.160181,
+      0.104326
+    ],
+    "angleDeg": 33.0762,
+    "magnitude": 0.191159,
+    "directionBin": 1,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_38",
+    "src": "eye/eye38.webp",
+    "pupil": [
+      0.474905,
+      0.454198
+    ],
+    "gaze": [
+      0.709886,
+      0.508906
+    ],
+    "openness": 0.35,
+    "vector": [
+      0.234981,
+      0.054708
+    ],
+    "angleDeg": 13.1061,
+    "magnitude": 0.241265,
+    "directionBin": 0,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_39",
+    "src": "eye/eye39.webp",
+    "pupil": [
+      0.52096,
+      0.492366
+    ],
+    "gaze": [
+      0.760987,
+      0.447837
+    ],
+    "openness": 0.5,
+    "vector": [
+      0.240027,
+      -0.044529
+    ],
+    "angleDeg": 349.4902,
+    "magnitude": 0.244122,
+    "directionBin": 15,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_40",
+    "src": "eye/eye40.webp",
+    "pupil": [
+      0.517434,
+      0.517812
+    ],
+    "gaze": [
+      0.637378,
+      0.28626
+    ],
+    "openness": 0.45,
+    "vector": [
+      0.119944,
+      -0.231552
+    ],
+    "angleDeg": 297.3842,
+    "magnitude": 0.260774,
+    "directionBin": 13,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_41",
+    "src": "eye/eye41.webp",
+    "pupil": [
+      0.502104,
+      0.474555
+    ],
+    "gaze": [
+      0.358345,
+      0.323155
+    ],
+    "openness": 0.65,
+    "vector": [
+      -0.143759,
+      -0.1514
+    ],
+    "angleDeg": 226.4829,
+    "magnitude": 0.208779,
+    "directionBin": 10,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_42",
+    "src": "eye/eye42.webp",
+    "pupil": [
+      0.493755,
+      0.540712
+    ],
+    "gaze": [
+      0.623341,
+      0.426209
+    ],
+    "openness": 0.3,
+    "vector": [
+      0.129586,
+      -0.114503
+    ],
+    "angleDeg": 318.536,
+    "magnitude": 0.172926,
+    "directionBin": 14,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_43",
+    "src": "eye/eye43.webp",
+    "pupil": [
+      0.552997,
+      0.571247
+    ],
+    "gaze": [
+      0.376629,
+      0.44402
+    ],
+    "openness": 0.35,
+    "vector": [
+      -0.176368,
+      -0.127227
+    ],
+    "angleDeg": 215.8056,
+    "magnitude": 0.217468,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_44",
+    "src": "eye/eye44.webp",
+    "pupil": [
+      0.506173,
+      0.57888
+    ],
+    "gaze": [
+      0.339506,
+      0.382952
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.166667,
+      -0.195928
+    ],
+    "angleDeg": 229.6137,
+    "magnitude": 0.257227,
+    "directionBin": 10,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_45",
+    "src": "eye/eye45.webp",
+    "pupil": [
+      0.514706,
+      0.48855
+    ],
+    "gaze": [
+      0.326797,
+      0.452926
+    ],
+    "openness": 0.5,
+    "vector": [
+      -0.187909,
+      -0.035624
+    ],
+    "angleDeg": 190.7348,
+    "magnitude": 0.191256,
+    "directionBin": 8,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_46",
+    "src": "eye/eye46.webp",
+    "pupil": [
+      0.523793,
+      0.47201
+    ],
+    "gaze": [
+      0.28654,
+      0.628499
+    ],
+    "openness": 0.2,
+    "vector": [
+      -0.237253,
+      0.156489
+    ],
+    "angleDeg": 146.5917,
+    "magnitude": 0.284214,
+    "directionBin": 6,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_47",
+    "src": "eye/eye47.webp",
+    "pupil": [
+      0.519243,
+      0.342239
+    ],
+    "gaze": [
+      0.521167,
+      0.51145
+    ],
+    "openness": 0.0,
+    "vector": [
+      0.001924,
+      0.169211
+    ],
+    "angleDeg": 89.3486,
+    "magnitude": 0.169222,
+    "directionBin": 3,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_48",
+    "src": "eye/eye48.webp",
+    "pupil": [
+      0.510094,
+      0.371501
+    ],
+    "gaze": [
+      0.606999,
+      0.552163
+    ],
+    "openness": 0.0,
+    "vector": [
+      0.096905,
+      0.180662
+    ],
+    "angleDeg": 61.7914,
+    "magnitude": 0.205011,
+    "directionBin": 2,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_49",
+    "src": "eye/eye49.webp",
+    "pupil": [
+      0.545129,
+      0.436387
+    ],
+    "gaze": [
+      0.379656,
+      0.576336
+    ],
+    "openness": 0.35,
+    "vector": [
+      -0.165473,
+      0.139949
+    ],
+    "angleDeg": 139.7771,
+    "magnitude": 0.216719,
+    "directionBin": 6,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_50",
+    "src": "eye/eye50.webp",
+    "pupil": [
+      0.522193,
+      0.479644
+    ],
+    "gaze": [
+      0.722585,
+      0.66285
+    ],
+    "openness": 0.2,
+    "vector": [
+      0.200392,
+      0.183206
+    ],
+    "angleDeg": 42.4347,
+    "magnitude": 0.271517,
+    "directionBin": 1,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_51",
+    "src": "eye/eye51.webp",
+    "pupil": [
+      0.4925,
+      0.510178
+    ],
+    "gaze": [
+      0.649167,
+      0.370229
+    ],
+    "openness": 0.4,
+    "vector": [
+      0.156667,
+      -0.139949
+    ],
+    "angleDeg": 318.2259,
+    "magnitude": 0.210072,
+    "directionBin": 14,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_52",
+    "src": "eye/eye52.webp",
+    "pupil": [
+      0.554487,
+      0.498728
+    ],
+    "gaze": [
+      0.387821,
+      0.349873
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.166666,
+      -0.148855
+    ],
+    "angleDeg": 221.7691,
+    "magnitude": 0.223462,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_53",
+    "src": "eye/eye53.webp",
+    "pupil": [
+      0.558642,
+      0.521628
+    ],
+    "gaze": [
+      0.395062,
+      0.44402
+    ],
+    "openness": 0.4,
+    "vector": [
+      -0.16358,
+      -0.077608
+    ],
+    "angleDeg": 205.3813,
+    "magnitude": 0.181056,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_54",
+    "src": "eye/eye54.webp",
+    "pupil": [
+      0.480118,
+      0.451654
+    ],
+    "gaze": [
+      0.539764,
+      0.55598
+    ],
+    "openness": 0.5,
+    "vector": [
+      0.059646,
+      0.104326
+    ],
+    "angleDeg": 60.2422,
+    "magnitude": 0.120173,
+    "directionBin": 2,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_55",
+    "src": "eye/eye55.webp",
+    "pupil": [
+      0.58565,
+      0.396947
+    ],
+    "gaze": [
+      0.422615,
+      0.568702
+    ],
+    "openness": 0.3,
+    "vector": [
+      -0.163035,
+      0.171755
+    ],
+    "angleDeg": 133.508,
+    "magnitude": 0.236813,
+    "directionBin": 5,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_56",
+    "src": "eye/eye56.webp",
+    "pupil": [
+      0.495134,
+      0.508906
+    ],
+    "gaze": [
+      0.461882,
+      0.517812
+    ],
+    "openness": 0.35,
+    "vector": [
+      -0.033252,
+      0.008906
+    ],
+    "angleDeg": 165.0062,
+    "magnitude": 0.034424,
+    "directionBin": 7,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_57",
+    "src": "eye/eye57.webp",
+    "pupil": [
+      0.511494,
+      0.545802
+    ],
+    "gaze": [
+      0.327586,
+      0.402036
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.183908,
+      -0.143766
+    ],
+    "angleDeg": 218.0157,
+    "magnitude": 0.233433,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_58",
+    "src": "eye/eye58.webp",
+    "pupil": [
+      0.515662,
+      0.5
+    ],
+    "gaze": [
+      0.30971,
+      0.474555
+    ],
+    "openness": 0.6,
+    "vector": [
+      -0.205952,
+      -0.025445
+    ],
+    "angleDeg": 187.0431,
+    "magnitude": 0.207518,
+    "directionBin": 8,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_59",
+    "src": "eye/eye59.webp",
+    "pupil": [
+      0.537587,
+      0.538168
+    ],
+    "gaze": [
+      0.488636,
+      0.592875
+    ],
+    "openness": 1.0,
+    "vector": [
+      -0.048951,
+      0.054707
+    ],
+    "angleDeg": 131.8217,
+    "magnitude": 0.07341,
+    "directionBin": 5,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_60",
+    "src": "eye/eye60.webp",
+    "pupil": [
+      0.550189,
+      0.526718
+    ],
+    "gaze": [
+      0.498106,
+      0.585242
+    ],
+    "openness": 1.0,
+    "vector": [
+      -0.052083,
+      0.058524
+    ],
+    "angleDeg": 131.6672,
+    "magnitude": 0.078343,
+    "directionBin": 5,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_61",
+    "src": "eye/eye61.webp",
+    "pupil": [
+      0.477654,
+      0.577608
+    ],
+    "gaze": [
+      0.594972,
+      0.430025
+    ],
+    "openness": 0.8,
+    "vector": [
+      0.117318,
+      -0.147583
+    ],
+    "angleDeg": 308.4822,
+    "magnitude": 0.188532,
+    "directionBin": 13,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_62",
+    "src": "eye/eye62.webp",
+    "pupil": [
+      0.506151,
+      0.597964
+    ],
+    "gaze": [
+      0.347979,
+      0.483461
+    ],
+    "openness": 0.75,
+    "vector": [
+      -0.158172,
+      -0.114503
+    ],
+    "angleDeg": 215.9013,
+    "magnitude": 0.195267,
+    "directionBin": 9,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_63",
+    "src": "eye/eye63.webp",
+    "pupil": [
+      0.489201,
+      0.475827
+    ],
+    "gaze": [
+      0.281857,
+      0.469466
+    ],
+    "openness": 0.7,
+    "vector": [
+      -0.207344,
+      -0.006361
+    ],
+    "angleDeg": 181.7572,
+    "magnitude": 0.207442,
+    "directionBin": 8,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_64",
+    "src": "eye/eye64.webp",
+    "pupil": [
+      0.517532,
+      0.440204
+    ],
+    "gaze": [
+      0.326087,
+      0.597964
+    ],
+    "openness": 0.2,
+    "vector": [
+      -0.191445,
+      0.15776
+    ],
+    "angleDeg": 140.5098,
+    "magnitude": 0.248071,
+    "directionBin": 6,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_65",
+    "src": "eye/eye65.webp",
+    "pupil": [
+      0.466387,
+      0.450382
+    ],
+    "gaze": [
+      0.677171,
+      0.479644
+    ],
+    "openness": 0.2,
+    "vector": [
+      0.210784,
+      0.029262
+    ],
+    "angleDeg": 7.9035,
+    "magnitude": 0.212805,
+    "directionBin": 0,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_66",
+    "src": "eye/eye66.webp",
+    "pupil": [
+      0.480244,
+      0.399491
+    ],
+    "gaze": [
+      0.53312,
+      0.659033
+    ],
+    "openness": 0.2,
+    "vector": [
+      0.052876,
+      0.259542
+    ],
+    "angleDeg": 78.4848,
+    "magnitude": 0.264873,
+    "directionBin": 3,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_67",
+    "src": "eye/eye67.webp",
+    "pupil": [
+      0.48924,
+      0.513995
+    ],
+    "gaze": [
+      0.56456,
+      0.558524
+    ],
+    "openness": 0.3,
+    "vector": [
+      0.07532,
+      0.044529
+    ],
+    "angleDeg": 30.5915,
+    "magnitude": 0.087498,
+    "directionBin": 1,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_68",
+    "src": "eye/eye68.webp",
+    "pupil": [
+      0.484546,
+      0.484733
+    ],
+    "gaze": [
+      0.520605,
+      0.678117
+    ],
+    "openness": 0.1,
+    "vector": [
+      0.036059,
+      0.193384
+    ],
+    "angleDeg": 79.4377,
+    "magnitude": 0.196717,
+    "directionBin": 3,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_69",
+    "src": "eye/eye69.webp",
+    "pupil": [
+      0.490469,
+      0.524173
+    ],
+    "gaze": [
+      0.469941,
+      0.536896
+    ],
+    "openness": 0.15,
+    "vector": [
+      -0.020528,
+      0.012723
+    ],
+    "angleDeg": 148.2099,
+    "magnitude": 0.024151,
+    "directionBin": 6,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_70",
+    "src": "eye/eye70.webp",
+    "pupil": [
+      0.489064,
+      0.525445
+    ],
+    "gaze": [
+      0.461722,
+      0.580153
+    ],
+    "openness": 0.25,
+    "vector": [
+      -0.027342,
+      0.054708
+    ],
+    "angleDeg": 116.555,
+    "magnitude": 0.06116,
+    "directionBin": 5,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_71",
+    "src": "eye/eye71.webp",
+    "pupil": [
+      0.503231,
+      0.470738
+    ],
+    "gaze": [
+      0.349758,
+      0.501272
+    ],
+    "openness": 0.65,
+    "vector": [
+      -0.153473,
+      0.030534
+    ],
+    "angleDeg": 168.7477,
+    "magnitude": 0.156481,
+    "directionBin": 7,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_72",
+    "src": "eye/eye72.webp",
+    "pupil": [
+      0.501346,
+      0.468193
+    ],
+    "gaze": [
+      0.385599,
+      0.569975
+    ],
+    "openness": 0.2,
+    "vector": [
+      -0.115747,
+      0.101782
+    ],
+    "angleDeg": 138.6733,
+    "magnitude": 0.154133,
+    "directionBin": 6,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_73",
+    "src": "eye/eye73.webp",
+    "pupil": [
+      0.497577,
+      0.477099
+    ],
+    "gaze": [
+      0.273829,
+      0.569975
+    ],
+    "openness": 0.65,
+    "vector": [
+      -0.223748,
+      0.092876
+    ],
+    "angleDeg": 157.4571,
+    "magnitude": 0.242258,
+    "directionBin": 6,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_74",
+    "src": "eye/eye74.webp",
+    "pupil": [
+      0.448263,
+      0.479644
+    ],
+    "gaze": [
+      0.628958,
+      0.466921
+    ],
+    "openness": 0.35,
+    "vector": [
+      0.180695,
+      -0.012723
+    ],
+    "angleDeg": 355.9724,
+    "magnitude": 0.181142,
+    "directionBin": 15,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_75",
+    "src": "eye/eye75.webp",
+    "pupil": [
+      0.422656,
+      0.5
+    ],
+    "gaze": [
+      0.569531,
+      0.5
+    ],
+    "openness": 0.5,
+    "vector": [
+      0.146875,
+      0.0
+    ],
+    "angleDeg": 0.0,
+    "magnitude": 0.146875,
+    "directionBin": 0,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_76",
+    "src": "eye/eye76.webp",
+    "pupil": [
+      0.508396,
+      0.447837
+    ],
+    "gaze": [
+      0.394207,
+      0.440204
+    ],
+    "openness": 0.8,
+    "vector": [
+      -0.114189,
+      -0.007633
+    ],
+    "angleDeg": 183.8243,
+    "magnitude": 0.114444,
+    "directionBin": 8,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_77",
+    "src": "eye/eye77.webp",
+    "pupil": [
+      0.498459,
+      0.477099
+    ],
+    "gaze": [
+      0.248844,
+      0.571247
+    ],
+    "openness": 0.5,
+    "vector": [
+      -0.249615,
+      0.094148
+    ],
+    "angleDeg": 159.3349,
+    "magnitude": 0.26678,
+    "directionBin": 7,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_78",
+    "src": "eye/eye78.webp",
+    "pupil": [
+      0.462401,
+      0.513995
+    ],
+    "gaze": [
+      0.626537,
+      0.489822
+    ],
+    "openness": 0.35,
+    "vector": [
+      0.164136,
+      -0.024173
+    ],
+    "angleDeg": 351.622,
+    "magnitude": 0.165906,
+    "directionBin": 15,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_79",
+    "src": "eye/eye79.webp",
+    "pupil": [
+      0.474132,
+      0.494911
+    ],
+    "gaze": [
+      0.531781,
+      0.466921
+    ],
+    "openness": 0.4,
+    "vector": [
+      0.057649,
+      -0.02799
+    ],
+    "angleDeg": 334.1023,
+    "magnitude": 0.064085,
+    "directionBin": 14,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_80",
+    "src": "eye/eye80.webp",
+    "pupil": [
+      0.513333,
+      0.497455
+    ],
+    "gaze": [
+      0.434222,
+      0.46056
+    ],
+    "openness": 0.6,
+    "vector": [
+      -0.079111,
+      -0.036895
+    ],
+    "angleDeg": 205.0029,
+    "magnitude": 0.087291,
+    "directionBin": 9,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_81",
+    "src": "eye/eye81.webp",
+    "pupil": [
+      0.459941,
+      0.51145
+    ],
+    "gaze": [
+      0.433976,
+      0.557252
+    ],
+    "openness": 0.3,
+    "vector": [
+      -0.025965,
+      0.045802
+    ],
+    "angleDeg": 119.5488,
+    "magnitude": 0.05265,
+    "directionBin": 5,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_82",
+    "src": "eye/eye82.webp",
+    "pupil": [
+      0.468724,
+      0.535623
+    ],
+    "gaze": [
+      0.589712,
+      0.400763
+    ],
+    "openness": 0.55,
+    "vector": [
+      0.120988,
+      -0.13486
+    ],
+    "angleDeg": 311.8965,
+    "magnitude": 0.181178,
+    "directionBin": 13,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_83",
+    "src": "eye/eye83.webp",
+    "pupil": [
+      0.517843,
+      0.533079
+    ],
+    "gaze": [
+      0.405353,
+      0.381679
+    ],
+    "openness": 0.65,
+    "vector": [
+      -0.11249,
+      -0.1514
+    ],
+    "angleDeg": 233.3877,
+    "magnitude": 0.188616,
+    "directionBin": 10,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_84",
+    "src": "eye/eye84.webp",
+    "pupil": [
+      0.420924,
+      0.427481
+    ],
+    "gaze": [
+      0.538488,
+      0.569975
+    ],
+    "openness": 0.2,
+    "vector": [
+      0.117564,
+      0.142494
+    ],
+    "angleDeg": 50.4758,
+    "magnitude": 0.184732,
+    "directionBin": 2,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_85",
+    "src": "eye/eye85.webp",
+    "pupil": [
+      0.490218,
+      0.613232
+    ],
+    "gaze": [
+      0.303612,
+      0.441476
+    ],
+    "openness": 0.6,
+    "vector": [
+      -0.186606,
+      -0.171756
+    ],
+    "angleDeg": 222.6271,
+    "magnitude": 0.253618,
+    "directionBin": 9,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_86",
+    "src": "eye/eye86.webp",
+    "pupil": [
+      0.452815,
+      0.569975
+    ],
+    "gaze": [
+      0.262417,
+      0.427481
+    ],
+    "openness": 0.6,
+    "vector": [
+      -0.190398,
+      -0.142494
+    ],
+    "angleDeg": 216.8112,
+    "magnitude": 0.237815,
+    "directionBin": 9,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_87",
+    "src": "eye/eye87.webp",
+    "pupil": [
+      0.444856,
+      0.479644
+    ],
+    "gaze": [
+      0.254733,
+      0.489822
+    ],
+    "openness": 0.65,
+    "vector": [
+      -0.190123,
+      0.010178
+    ],
+    "angleDeg": 176.9357,
+    "magnitude": 0.190395,
+    "directionBin": 7,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_88",
+    "src": "eye/eye88.webp",
+    "pupil": [
+      0.457259,
+      0.408397
+    ],
+    "gaze": [
+      0.294399,
+      0.51145
+    ],
+    "openness": 0.1,
+    "vector": [
+      -0.16286,
+      0.103053
+    ],
+    "angleDeg": 147.6756,
+    "magnitude": 0.192726,
+    "directionBin": 6,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_89",
+    "src": "eye/eye89.webp",
+    "pupil": [
+      0.431711,
+      0.377863
+    ],
+    "gaze": [
+      0.448195,
+      0.57888
+    ],
+    "openness": 0.05,
+    "vector": [
+      0.016484,
+      0.201017
+    ],
+    "angleDeg": 85.3121,
+    "magnitude": 0.201692,
+    "directionBin": 3,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_90",
+    "src": "eye/eye90.webp",
+    "pupil": [
+      0.46465,
+      0.470738
+    ],
+    "gaze": [
+      0.531422,
+      0.732824
+    ],
+    "openness": 0.05,
+    "vector": [
+      0.066772,
+      0.262086
+    ],
+    "angleDeg": 75.7068,
+    "magnitude": 0.270458,
+    "directionBin": 3,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_91",
+    "src": "eye/eye91.webp",
+    "pupil": [
+      0.479622,
+      0.465649
+    ],
+    "gaze": [
+      0.624454,
+      0.618321
+    ],
+    "openness": 0.05,
+    "vector": [
+      0.144832,
+      0.152672
+    ],
+    "angleDeg": 46.5095,
+    "magnitude": 0.21044,
+    "directionBin": 2,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_92",
+    "src": "eye/eye92.webp",
+    "pupil": [
+      0.459259,
+      0.332061
+    ],
+    "gaze": [
+      0.597037,
+      0.535623
+    ],
+    "openness": 0.1,
+    "vector": [
+      0.137778,
+      0.203562
+    ],
+    "angleDeg": 55.9085,
+    "magnitude": 0.245805,
+    "directionBin": 2,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_93",
+    "src": "eye/eye93.webp",
+    "pupil": [
+      0.454633,
+      0.405852
+    ],
+    "gaze": [
+      0.530032,
+      0.642494
+    ],
+    "openness": 0.1,
+    "vector": [
+      0.075399,
+      0.236642
+    ],
+    "angleDeg": 72.3271,
+    "magnitude": 0.248364,
+    "directionBin": 3,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_94",
+    "src": "eye/eye94.webp",
+    "pupil": [
+      0.442322,
+      0.48855
+    ],
+    "gaze": [
+      0.51573,
+      0.57888
+    ],
+    "openness": 0.25,
+    "vector": [
+      0.073408,
+      0.09033
+    ],
+    "angleDeg": 50.9005,
+    "magnitude": 0.116397,
+    "directionBin": 2,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_95",
+    "src": "eye/eye95.webp",
+    "pupil": [
+      0.44046,
+      0.474555
+    ],
+    "gaze": [
+      0.585927,
+      0.590331
+    ],
+    "openness": 0.2,
+    "vector": [
+      0.145467,
+      0.115776
+    ],
+    "angleDeg": 38.516,
+    "magnitude": 0.185916,
+    "directionBin": 1,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_96",
+    "src": "eye/eye96.webp",
+    "pupil": [
+      0.467096,
+      0.55598
+    ],
+    "gaze": [
+      0.649499,
+      0.503817
+    ],
+    "openness": 0.25,
+    "vector": [
+      0.182403,
+      -0.052163
+    ],
+    "angleDeg": 344.0407,
+    "magnitude": 0.189715,
+    "directionBin": 15,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_97",
+    "src": "eye/eye97.webp",
+    "pupil": [
+      0.481245,
+      0.463104
+    ],
+    "gaze": [
+      0.692668,
+      0.447837
+    ],
+    "openness": 0.55,
+    "vector": [
+      0.211423,
+      -0.015267
+    ],
+    "angleDeg": 355.8698,
+    "magnitude": 0.211974,
+    "directionBin": 15,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_98",
+    "src": "eye/eye98.webp",
+    "pupil": [
+      0.571429,
+      0.498726
+    ],
+    "gaze": [
+      0.601648,
+      0.526752
+    ],
+    "openness": 0.6,
+    "vector": [
+      0.030219,
+      0.028026
+    ],
+    "angleDeg": 42.8438,
+    "magnitude": 0.041215,
+    "directionBin": 1,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_99",
+    "src": "eye/eye99.webp",
+    "pupil": [
+      0.57528,
+      0.549618
+    ],
+    "gaze": [
+      0.486775,
+      0.597964
+    ],
+    "openness": 0.75,
+    "vector": [
+      -0.088505,
+      0.048346
+    ],
+    "angleDeg": 151.3544,
+    "magnitude": 0.100849,
+    "directionBin": 6,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_100",
+    "src": "eye/eye100.webp",
+    "pupil": [
+      0.420605,
+      0.519084
+    ],
+    "gaze": [
+      0.362004,
+      0.458015
+    ],
+    "openness": 0.4,
+    "vector": [
+      -0.058601,
+      -0.061069
+    ],
+    "angleDeg": 226.1815,
+    "magnitude": 0.084637,
+    "directionBin": 10,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_101",
+    "src": "eye/eye101.webp",
+    "pupil": [
+      0.417165,
+      0.48855
+    ],
+    "gaze": [
+      0.247225,
+      0.559796
+    ],
+    "openness": 0.25,
+    "vector": [
+      -0.16994,
+      0.071246
+    ],
+    "angleDeg": 157.2545,
+    "magnitude": 0.18427,
+    "directionBin": 6,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_102",
+    "src": "eye/eye102.webp",
+    "pupil": [
+      0.391753,
+      0.505089
+    ],
+    "gaze": [
+      0.195876,
+      0.515267
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.195877,
+      0.010178
+    ],
+    "angleDeg": 177.0255,
+    "magnitude": 0.196141,
+    "directionBin": 7,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_103",
+    "src": "eye/eye103.webp",
+    "pupil": [
+      0.429066,
+      0.641221
+    ],
+    "gaze": [
+      0.265571,
+      0.554707
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.163495,
+      -0.086514
+    ],
+    "angleDeg": 207.8857,
+    "magnitude": 0.184974,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_104",
+    "src": "eye/eye104.webp",
+    "pupil": [
+      0.423846,
+      0.614504
+    ],
+    "gaze": [
+      0.258462,
+      0.516539
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.165384,
+      -0.097965
+    ],
+    "angleDeg": 210.6403,
+    "magnitude": 0.192221,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_105",
+    "src": "eye/eye105.webp",
+    "pupil": [
+      0.451472,
+      0.620865
+    ],
+    "gaze": [
+      0.301909,
+      0.498728
+    ],
+    "openness": 0.5,
+    "vector": [
+      -0.149563,
+      -0.122137
+    ],
+    "angleDeg": 219.236,
+    "magnitude": 0.193097,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_106",
+    "src": "eye/eye106.webp",
+    "pupil": [
+      0.479552,
+      0.60828
+    ],
+    "gaze": [
+      0.364654,
+      0.487261
+    ],
+    "openness": 0.5,
+    "vector": [
+      -0.114898,
+      -0.121019
+    ],
+    "angleDeg": 226.4862,
+    "magnitude": 0.166875,
+    "directionBin": 10,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_107",
+    "src": "eye/eye107.webp",
+    "pupil": [
+      0.472097,
+      0.613232
+    ],
+    "gaze": [
+      0.60081,
+      0.493639
+    ],
+    "openness": 0.5,
+    "vector": [
+      0.128713,
+      -0.119593
+    ],
+    "angleDeg": 317.1035,
+    "magnitude": 0.175697,
+    "directionBin": 14,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_108",
+    "src": "eye/eye108.webp",
+    "pupil": [
+      0.476109,
+      0.603053
+    ],
+    "gaze": [
+      0.697099,
+      0.592875
+    ],
+    "openness": 0.45,
+    "vector": [
+      0.22099,
+      -0.010178
+    ],
+    "angleDeg": 357.363,
+    "magnitude": 0.221224,
+    "directionBin": 15,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_109",
+    "src": "eye/eye109.webp",
+    "pupil": [
+      0.516175,
+      0.494911
+    ],
+    "gaze": [
+      0.721694,
+      0.529262
+    ],
+    "openness": 0.45,
+    "vector": [
+      0.205519,
+      0.034351
+    ],
+    "angleDeg": 9.4889,
+    "magnitude": 0.20837,
+    "directionBin": 0,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_110",
+    "src": "eye/eye110.webp",
+    "pupil": [
+      0.468792,
+      0.498728
+    ],
+    "gaze": [
+      0.63365,
+      0.603053
+    ],
+    "openness": 0.15,
+    "vector": [
+      0.164858,
+      0.104325
+    ],
+    "angleDeg": 32.3263,
+    "magnitude": 0.195095,
+    "directionBin": 1,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_111",
+    "src": "eye/eye111.webp",
+    "pupil": [
+      0.474478,
+      0.547074
+    ],
+    "gaze": [
+      0.610596,
+      0.727735
+    ],
+    "openness": 0.35,
+    "vector": [
+      0.136118,
+      0.180661
+    ],
+    "angleDeg": 53.004,
+    "magnitude": 0.2262,
+    "directionBin": 2,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_112",
+    "src": "eye/eye112.webp",
+    "pupil": [
+      0.489184,
+      0.408397
+    ],
+    "gaze": [
+      0.542281,
+      0.632316
+    ],
+    "openness": 0.1,
+    "vector": [
+      0.053097,
+      0.223919
+    ],
+    "angleDeg": 76.6601,
+    "magnitude": 0.230128,
+    "directionBin": 3,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_113",
+    "src": "eye/eye113.webp",
+    "pupil": [
+      0.55341,
+      0.438931
+    ],
+    "gaze": [
+      0.495892,
+      0.618321
+    ],
+    "openness": 0.15,
+    "vector": [
+      -0.057518,
+      0.17939
+    ],
+    "angleDeg": 107.7775,
+    "magnitude": 0.188385,
+    "directionBin": 4,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_114",
+    "src": "eye/eye114.webp",
+    "pupil": [
+      0.522282,
+      0.408397
+    ],
+    "gaze": [
+      0.466239,
+      0.648855
+    ],
+    "openness": 0.2,
+    "vector": [
+      -0.056043,
+      0.240458
+    ],
+    "angleDeg": 103.1196,
+    "magnitude": 0.246903,
+    "directionBin": 4,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_115",
+    "src": "eye/eye115.webp",
+    "pupil": [
+      0.581409,
+      0.442748
+    ],
+    "gaze": [
+      0.437424,
+      0.568702
+    ],
+    "openness": 0.2,
+    "vector": [
+      -0.143985,
+      0.125954
+    ],
+    "angleDeg": 138.8215,
+    "magnitude": 0.191301,
+    "directionBin": 6,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_116",
+    "src": "eye/eye116.webp",
+    "pupil": [
+      0.553294,
+      0.53944
+    ],
+    "gaze": [
+      0.456329,
+      0.678117
+    ],
+    "openness": 0.3,
+    "vector": [
+      -0.096965,
+      0.138677
+    ],
+    "angleDeg": 124.9618,
+    "magnitude": 0.169214,
+    "directionBin": 5,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_117",
+    "src": "eye/eye117.webp",
+    "pupil": [
+      0.544482,
+      0.583969
+    ],
+    "gaze": [
+      0.371685,
+      0.611959
+    ],
+    "openness": 0.4,
+    "vector": [
+      -0.172797,
+      0.02799
+    ],
+    "angleDeg": 170.799,
+    "magnitude": 0.175049,
+    "directionBin": 7,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_118",
+    "src": "eye/eye118.webp",
+    "pupil": [
+      0.533551,
+      0.525478
+    ],
+    "gaze": [
+      0.333178,
+      0.571338
+    ],
+    "openness": 0.65,
+    "vector": [
+      -0.200373,
+      0.04586
+    ],
+    "angleDeg": 167.1086,
+    "magnitude": 0.205554,
+    "directionBin": 7,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_119",
+    "src": "eye/eye119.webp",
+    "pupil": [
+      0.538161,
+      0.708651
+    ],
+    "gaze": [
+      0.382914,
+      0.544529
+    ],
+    "openness": 0.55,
+    "vector": [
+      -0.155247,
+      -0.164122
+    ],
+    "angleDeg": 226.5918,
+    "magnitude": 0.225915,
+    "directionBin": 10,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_120",
+    "src": "eye/eye120.webp",
+    "pupil": [
+      0.564155,
+      0.564885
+    ],
+    "gaze": [
+      0.366599,
+      0.507634
+    ],
+    "openness": 0.5,
+    "vector": [
+      -0.197556,
+      -0.057251
+    ],
+    "angleDeg": 196.1614,
+    "magnitude": 0.205684,
+    "directionBin": 8,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_121",
+    "src": "eye/eye121.webp",
+    "pupil": [
+      0.574654,
+      0.463104
+    ],
+    "gaze": [
+      0.443779,
+      0.540712
+    ],
+    "openness": 0.4,
+    "vector": [
+      -0.130875,
+      0.077608
+    ],
+    "angleDeg": 149.3323,
+    "magnitude": 0.152155,
+    "directionBin": 6,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_122",
+    "src": "eye/eye122.webp",
+    "pupil": [
+      0.563091,
+      0.55598
+    ],
+    "gaze": [
+      0.614616,
+      0.760814
+    ],
+    "openness": 0.55,
+    "vector": [
+      0.051525,
+      0.204834
+    ],
+    "angleDeg": 75.8805,
+    "magnitude": 0.211215,
+    "directionBin": 3,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_123",
+    "src": "eye/eye123.webp",
+    "pupil": [
+      0.548027,
+      0.408397
+    ],
+    "gaze": [
+      0.479417,
+      0.375318
+    ],
+    "openness": 0.3,
+    "vector": [
+      -0.06861,
+      -0.033079
+    ],
+    "angleDeg": 205.7402,
+    "magnitude": 0.076168,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_124",
+    "src": "eye/eye124.webp",
+    "pupil": [
+      0.445095,
+      0.519108
+    ],
+    "gaze": [
+      0.40279,
+      0.483439
+    ],
+    "openness": 0.35,
+    "vector": [
+      -0.042305,
+      -0.035669
+    ],
+    "angleDeg": 220.1355,
+    "magnitude": 0.055335,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_125",
+    "src": "eye/eye125.webp",
+    "pupil": [
+      0.478261,
+      0.510178
+    ],
+    "gaze": [
+      0.610586,
+      0.720102
+    ],
+    "openness": 0.35,
+    "vector": [
+      0.132325,
+      0.209924
+    ],
+    "angleDeg": 57.7748,
+    "magnitude": 0.248149,
+    "directionBin": 2,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_126",
+    "src": "eye/eye126.webp",
+    "pupil": [
+      0.363964,
+      0.436387
+    ],
+    "gaze": [
+      0.504505,
+      0.651399
+    ],
+    "openness": 0.2,
+    "vector": [
+      0.140541,
+      0.215012
+    ],
+    "angleDeg": 56.8297,
+    "magnitude": 0.256869,
+    "directionBin": 2,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_127",
+    "src": "eye/eye127.webp",
+    "pupil": [
+      0.371843,
+      0.422392
+    ],
+    "gaze": [
+      0.484097,
+      0.66285
+    ],
+    "openness": 0.4,
+    "vector": [
+      0.112254,
+      0.240458
+    ],
+    "angleDeg": 64.9752,
+    "magnitude": 0.26537,
+    "directionBin": 2,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_128",
+    "src": "eye/eye128.webp",
+    "pupil": [
+      0.36032,
+      0.424936
+    ],
+    "gaze": [
+      0.488434,
+      0.632316
+    ],
+    "openness": 0.15,
+    "vector": [
+      0.128114,
+      0.20738
+    ],
+    "angleDeg": 58.2933,
+    "magnitude": 0.243761,
+    "directionBin": 2,
+    "opennessBand": "closed"
+  },
+  {
+    "id": "eye_129",
+    "src": "eye/eye129.webp",
+    "pupil": [
+      0.352234,
+      0.450382
+    ],
+    "gaze": [
+      0.552405,
+      0.57888
+    ],
+    "openness": 0.2,
+    "vector": [
+      0.200171,
+      0.128498
+    ],
+    "angleDeg": 32.6981,
+    "magnitude": 0.237866,
+    "directionBin": 1,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_130",
+    "src": "eye/eye130.webp",
+    "pupil": [
+      0.453372,
+      0.508906
+    ],
+    "gaze": [
+      0.659867,
+      0.547074
+    ],
+    "openness": 0.2,
+    "vector": [
+      0.206495,
+      0.038168
+    ],
+    "angleDeg": 10.4722,
+    "magnitude": 0.209993,
+    "directionBin": 0,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_131",
+    "src": "eye/eye131.webp",
+    "pupil": [
+      0.490008,
+      0.529262
+    ],
+    "gaze": [
+      0.722905,
+      0.566158
+    ],
+    "openness": 0.7,
+    "vector": [
+      0.232897,
+      0.036896
+    ],
+    "angleDeg": 9.0021,
+    "magnitude": 0.235801,
+    "directionBin": 0,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_132",
+    "src": "eye/eye132.webp",
+    "pupil": [
+      0.525754,
+      0.544529
+    ],
+    "gaze": [
+      0.747241,
+      0.627226
+    ],
+    "openness": 0.35,
+    "vector": [
+      0.221487,
+      0.082697
+    ],
+    "angleDeg": 20.4742,
+    "magnitude": 0.236422,
+    "directionBin": 0,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_133",
+    "src": "eye/eye133.webp",
+    "pupil": [
+      0.444735,
+      0.613232
+    ],
+    "gaze": [
+      0.65534,
+      0.477099
+    ],
+    "openness": 0.4,
+    "vector": [
+      0.210605,
+      -0.136133
+    ],
+    "angleDeg": 327.1218,
+    "magnitude": 0.250772,
+    "directionBin": 14,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_134",
+    "src": "eye/eye134.webp",
+    "pupil": [
+      0.465061,
+      0.59542
+    ],
+    "gaze": [
+      0.642587,
+      0.466921
+    ],
+    "openness": 0.45,
+    "vector": [
+      0.177526,
+      -0.128499
+    ],
+    "angleDeg": 324.1018,
+    "magnitude": 0.219152,
+    "directionBin": 14,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_135",
+    "src": "eye/eye135.webp",
+    "pupil": [
+      0.471762,
+      0.57888
+    ],
+    "gaze": [
+      0.546738,
+      0.447837
+    ],
+    "openness": 0.55,
+    "vector": [
+      0.074976,
+      -0.131043
+    ],
+    "angleDeg": 299.7759,
+    "magnitude": 0.150976,
+    "directionBin": 13,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_136",
+    "src": "eye/eye136.webp",
+    "pupil": [
+      0.464147,
+      0.625954
+    ],
+    "gaze": [
+      0.42345,
+      0.465649
+    ],
+    "openness": 0.5,
+    "vector": [
+      -0.040697,
+      -0.160305
+    ],
+    "angleDeg": 255.7551,
+    "magnitude": 0.16539,
+    "directionBin": 11,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_137",
+    "src": "eye/eye137.webp",
+    "pupil": [
+      0.485401,
+      0.678344
+    ],
+    "gaze": [
+      0.400547,
+      0.514013
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.084854,
+      -0.164331
+    ],
+    "angleDeg": 242.69,
+    "magnitude": 0.184946,
+    "directionBin": 10,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_138",
+    "src": "eye/eye138.webp",
+    "pupil": [
+      0.454792,
+      0.586514
+    ],
+    "gaze": [
+      0.327306,
+      0.463104
+    ],
+    "openness": 0.45,
+    "vector": [
+      -0.127486,
+      -0.12341
+    ],
+    "angleDeg": 224.0693,
+    "magnitude": 0.177434,
+    "directionBin": 9,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_139",
+    "src": "eye/eye139.webp",
+    "pupil": [
+      0.375346,
+      0.506361
+    ],
+    "gaze": [
+      0.565559,
+      0.524173
+    ],
+    "openness": 0.7,
+    "vector": [
+      0.190213,
+      0.017812
+    ],
+    "angleDeg": 5.3497,
+    "magnitude": 0.191045,
+    "directionBin": 0,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_140",
+    "src": "eye/eye140.webp",
+    "pupil": [
+      0.410924,
+      0.502545
+    ],
+    "gaze": [
+      0.589076,
+      0.456743
+    ],
+    "openness": 0.4,
+    "vector": [
+      0.178152,
+      -0.045802
+    ],
+    "angleDeg": 345.5818,
+    "magnitude": 0.183946,
+    "directionBin": 15,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_141",
+    "src": "eye/eye141.webp",
+    "pupil": [
+      0.500918,
+      0.541985
+    ],
+    "gaze": [
+      0.524793,
+      0.549618
+    ],
+    "openness": 0.55,
+    "vector": [
+      0.023875,
+      0.007633
+    ],
+    "angleDeg": 17.7294,
+    "magnitude": 0.025065,
+    "directionBin": 0,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_142",
+    "src": "eye/eye142.webp",
+    "pupil": [
+      0.492141,
+      0.465649
+    ],
+    "gaze": [
+      0.478389,
+      0.447837
+    ],
+    "openness": 0.3,
+    "vector": [
+      -0.013752,
+      -0.017812
+    ],
+    "angleDeg": 232.3296,
+    "magnitude": 0.022503,
+    "directionBin": 10,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_143",
+    "src": "eye/eye143.webp",
+    "pupil": [
+      0.502674,
+      0.486005
+    ],
+    "gaze": [
+      0.428699,
+      0.458015
+    ],
+    "openness": 0.4,
+    "vector": [
+      -0.073975,
+      -0.02799
+    ],
+    "angleDeg": 200.7252,
+    "magnitude": 0.079093,
+    "directionBin": 8,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_144",
+    "src": "eye/eye144.webp",
+    "pupil": [
+      0.485663,
+      0.563613
+    ],
+    "gaze": [
+      0.489247,
+      0.5
+    ],
+    "openness": 0.5,
+    "vector": [
+      0.003584,
+      -0.063613
+    ],
+    "angleDeg": 273.2247,
+    "magnitude": 0.063714,
+    "directionBin": 12,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_145",
+    "src": "eye/eye145.webp",
+    "pupil": [
+      0.49446,
+      0.491094
+    ],
+    "gaze": [
+      0.402124,
+      0.512723
+    ],
+    "openness": 0.6,
+    "vector": [
+      -0.092336,
+      0.021629
+    ],
+    "angleDeg": 166.8166,
+    "magnitude": 0.094835,
+    "directionBin": 7,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_146",
+    "src": "eye/eye146.webp",
+    "pupil": [
+      0.493243,
+      0.538217
+    ],
+    "gaze": [
+      0.468147,
+      0.576433
+    ],
+    "openness": 0.6,
+    "vector": [
+      -0.025096,
+      0.038216
+    ],
+    "angleDeg": 123.2924,
+    "magnitude": 0.045719,
+    "directionBin": 5,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_147",
+    "src": "eye/eye147.webp",
+    "pupil": [
+      0.4865,
+      0.535623
+    ],
+    "gaze": [
+      0.45082,
+      0.583969
+    ],
+    "openness": 0.55,
+    "vector": [
+      -0.03568,
+      0.048346
+    ],
+    "angleDeg": 126.4278,
+    "magnitude": 0.060087,
+    "directionBin": 5,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_148",
+    "src": "eye/eye148.webp",
+    "pupil": [
+      0.508055,
+      0.513995
+    ],
+    "gaze": [
+      0.488493,
+      0.562341
+    ],
+    "openness": 0.55,
+    "vector": [
+      -0.019562,
+      0.048346
+    ],
+    "angleDeg": 112.0295,
+    "magnitude": 0.052154,
+    "directionBin": 4,
+    "opennessBand": "squinted"
+  },
+  {
+    "id": "eye_149",
+    "src": "eye/eye149.webp",
+    "pupil": [
+      0.40552,
+      0.530573
+    ],
+    "gaze": [
+      0.318471,
+      0.609554
+    ],
+    "openness": 0.75,
+    "vector": [
+      -0.087049,
+      0.078981
+    ],
+    "angleDeg": 137.782,
+    "magnitude": 0.117539,
+    "directionBin": 6,
+    "opennessBand": "open"
+  },
+  {
+    "id": "eye_150",
+    "src": "eye/eye150.webp",
+    "pupil": [
+      0.495693,
+      0.507634
+    ],
+    "gaze": [
+      0.528424,
+      0.417303
+    ],
+    "openness": 0.55,
+    "vector": [
+      0.032731,
+      -0.090331
+    ],
+    "angleDeg": 289.9177,
+    "magnitude": 0.096078,
+    "directionBin": 12,
+    "opennessBand": "squinted"
+  }
+]

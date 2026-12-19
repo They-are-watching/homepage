@@ -1,0 +1,201 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr minmax(0, 750px) 1fr;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.main-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin: 24px 0;
+    border: 2px solid color-mix(in srgb, var(--foreground) 100%, transparent);
+    overflow: hidden;
+}
+
+.main-container::before {
+    content: "";
+    position: absolute;
+
+    /* distance from main-container (negative = outside, positive = inside) */
+    inset: 8px;
+
+    /* corner settings */
+    --len: 24px;
+
+    border: 2px solid var(--foreground);
+    pointer-events: none;
+
+    clip-path: polygon(0 0, var(--len) 0, var(--len) 50%, calc(100% - var(--len)) 50%, calc(100% - var(--len)) 0, 100% 0,
+            100% var(--len), 50% var(--len), 50% calc(100% - var(--len)), 100% calc(100% - var(--len)), 100% 100%,
+            calc(100% - var(--len)) 100%, calc(100% - var(--len)) 50%, var(--len) 50%, var(--len) 100%, 0 100%,
+            0 calc(100% - var(--len)), 50% calc(100% - var(--len)), 50% var(--len), 0 var(--len));
+    /*holy shi was that stuff repetitive*/
+}
+
+.scroll-viewport {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 32px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.scroll-viewport::-webkit-scrollbar {
+    display: none;
+}
+
+.ascii-scrollbar {
+    position: absolute;
+    top: 24px;
+    bottom: 24px;
+    left: 6px;
+    width: 1ch;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    touch-action: none;
+}
+
+.ascii-arrow {
+    padding: 2px 0;
+}
+
+.ascii-track {
+    flex: 1;
+    white-space: pre;
+    overflow: hidden;
+}
+
+@media (pointer: coarse) {
+    .ascii-arrow {
+        position: relative;
+        z-index: 2;
+        padding: 10px 12px;
+        margin: -8px -12px;
+    }
+
+    .ascii-track {
+        padding: 0 12px;
+        margin: 0 -12px;
+    }
+}
+
+.side-zone {
+    position: relative;
+    overflow: hidden;
+}
+
+.top-section {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.bottom-section {
+    display: flex;
+    align-items: flex-end;
+}
+
+.center-content {
+    text-align: center;
+}
+
+.top-center-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.top-center-content>p {
+    font-size: clamp(1.15rem, 4.5vw, 2rem);
+    text-align: center;
+}
+
+custom-emoji {
+    display: inline-block;
+    line-height: 0;
+}
+
+.direct {
+    max-width: 125px;
+    margin-right: 25px;
+}
+
+/* UTILITY CLASSES */
+
+.flex-box {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* edge stuff */
+.right-most {
+    margin-left: auto;
+}
+
+.left-most {
+    margin-right: auto;
+}
+
+.bottom-most {
+    margin-top: auto;
+}
+
+.top-most {
+    margin-bottom: auto;
+}
+
+/* center stuff */
+.center-x {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.center-y {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.center-all {
+    margin: auto;
+}
+
+/* pin stuff */
+.pin-container {
+    position: relative;
+}
+
+/* specific edges */
+.pin-right {
+    position: absolute;
+    right: 0;
+}
+
+.pin-left {
+    position: absolute;
+    left: 0;
+}
+
+.pin-top {
+    position: absolute;
+    top: 0;
+}
+
+.pin-bottom {
+    position: absolute;
+    bottom: 0;
+}

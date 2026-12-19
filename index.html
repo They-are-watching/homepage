@@ -3,16 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>Heratic Homepage</title>
+    <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/style.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body class="pin-container">
+    <div class="side-zone left-zone eye-zone"></div>
 
-    <main>
-        <h1>My Website</h1>
-        <p>Welcome to my website.</p>
+    <main class="main-container">
+        <!-- scroolbar wrappor -->
+        <div class="scroll-viewport" id="scroll-viewport" tabindex="0">
+            <div class="top-section flex-box">
+                <h1 class="center-x">
+                    Heya there!:happy#accent:
+                </h1>
+            </div>
+            <div class="top-center-content">
+                <p>
+                    <a href="projects.html">Projects</a>
+                </p>
+                <p>
+                    <a href="updates.html">Blog & Updates</a>
+                </p>
+                <p>
+                    <a href="about.html">Shareables</a>
+                </p>
+                <p>
+                    <a href="ideas.html">My Ideas</a>
+                </p>
+                <p>
+                    <a href="networking.html">Direct Social Media Links</a>
+                </p>
+            </div>
+            <div class="bottom-section">
+            </div>
+        </div>
     </main>
 
+    <div class="side-zone right-zone eye-zone">
+        <!-- ASCII scrollbar better than default, even if no one will ever see it really -->
+        <div class="ascii-scrollbar" id="ascii-scrollbar" aria-hidden="true"></div>
+    </div>
+    <div class="pin-right pin-bottom muted">
+        <p>Copyright © 2026 Herasy.</p>
+        <p class="pin-right">All rights reserved.</p>
+    </div>
 </body>
+
+
 </html>
