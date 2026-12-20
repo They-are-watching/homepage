@@ -552,7 +552,7 @@ emojiDomObserver.observe(document.body, {
     const EYE_EDGE_PADDING = 1;
     const EYE_GAP = 28;
     const EYE_HOLD_DELAY_MS = 180;
-    const EYE_DONT_DELAY_MS = 5000;
+    const EYE_DONT_DELAY_MS = 15000;
     const EYE_BLINK_CONFIG = {
         enabled: true,
         minDelayMs: 2200,
@@ -911,7 +911,7 @@ emojiDomObserver.observe(document.body, {
     const container = document.querySelector('.main-container');
     if (!container) return;
 
-    const SHADOW_SPACING = 29;
+    const SHADOW_SPACING = 25;
     const SHADOW_SIZE = 80;
     const ROTATION_DURATION = 2.4;
 
@@ -1175,3 +1175,937 @@ emojiDomObserver.observe(document.body, {
     rebuild();
     new ResizeObserver(rebuild).observe(container);
 })();
+
+// dynamic accenting for other pages cuz im a lazy bum and dont wanna do ts for EVRY PAGE
+const PAGE_ACCENTS = {
+    'projects': '#ff7b72',
+    'blog': '#79c0ff',
+    'shareables': '#7ee787',
+    'ideas': '#d2a8ff',
+    'social': '#ffa657'
+};
+
+function getMutedHex(hex, factor = 0.65) {
+    const clean = hex.replace('#', '');
+    const num = parseInt(clean, 16);
+    const r = Math.round(((num >> 16) & 255) * factor);
+    const g = Math.round(((num >> 8) & 255) * factor);
+    const b = Math.round((num & 255) * factor);
+    return `#${((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1)}`;
+}
+
+function resolveAccentKey(textOrPath) {
+    const normalized = textOrPath.toLowerCase();
+    return Object.keys(PAGE_ACCENTS).find(key => normalized.includes(key)) || null;
+}
+
+function applyAccentTheme(hex) {
+    if (!hex) return;
+    const root = document.documentElement;
+    root.style.setProperty('--accent', hex);
+    root.style.setProperty('--accent-muted', getMutedHex(hex));
+}
+
+let isRainbowMode = false;
+
+function resetAccentTheme() {
+    if (isRainbowMode) return;
+    const root = document.documentElement;
+    const pageKey = resolveAccentKey(window.location.pathname);
+    if (pageKey) {
+        applyAccentTheme(PAGE_ACCENTS[pageKey]);
+    } else {
+        root.style.removeProperty('--accent');
+        root.style.removeProperty('--accent-muted');
+    }
+}
+
+
+resetAccentTheme();
+
+// menu option animations :DDD
+const MENU_FONT_PROCEDURES = {
+    projects: {
+        finalFont: "'Silkscreen', 'Courier New', monospace",
+        async enter({ chars, finalFont, isCancelled, sleep }) {
+            const BLOCK_SIZES = [8, 6, 4, 2];
+            const STEP_MS = 45;
+            const STAGGER_MS = 35;
+
+            chars.forEach((ch) => {
+                ch.style.fontFamily = finalFont;
+                const w = ch.offsetWidth;
+                const h = ch.offsetHeight;
+                ch.style.width = `${w}px`;
+                ch.style.height = `${h}px`;
+                ch.style.verticalAlign = 'bottom';
+            });
+
+            const tasks = chars.map(async (ch, idx) => {
+                await sleep(idx * STAGGER_MS);
+                if (isCancelled()) return;
+
+                const charText = ch.textContent;
+                if (charText === ' ') return;
+
+                const width = ch.offsetWidth;
+                const height = ch.offsetHeight;
+                if (width <= 0 || height <= 0) return;
+
+                const computed = getComputedStyle(ch);
+                const fontSize = parseFloat(computed.fontSize) || 16;
+
+                const srcCanvas = document.createElement('canvas');
+                srcCanvas.width = width;
+                srcCanvas.height = height;
+                const srcCtx = srcCanvas.getContext('2d', { willReadFrequently: true });
+                srcCtx.fillStyle = '#ffffff';
+                srcCtx.font = `${computed.fontWeight} ${fontSize}px ${finalFont}`;
+                srcCtx.textAlign = 'center';
+                srcCtx.textBaseline = 'middle';
+                srcCtx.fillText(charText, width / 2, height / 2);
+                const srcData = srcCtx.getImageData(0, 0, width, height).data;
+
+                const canvas = document.createElement('canvas');
+                canvas.width = width;
+                canvas.height = height;
+                canvas.style.width = `${width}px`;
+                canvas.style.height = `${height}px`;
+                canvas.className = 'pixel-char-canvas';
+
+                const ctx = canvas.getContext('2d');
+                ctx.imageSmoothingEnabled = false;
+
+                ch.textContent = '';
+                ch.appendChild(canvas);
+
+                for (const block of BLOCK_SIZES) {
+                    if (isCancelled()) return;
+
+                    ctx.clearRect(0, 0, width, height);
+                    ctx.fillStyle = getComputedStyle(ch).color;
+
+                    for (let y = 0; y < height; y += block) {
+                        const sampleY = Math.min(height - 1, Math.floor(y + block * 0.5));
+                        for (let x = 0; x < width; x += block) {
+                            const sampleX = Math.min(width - 1, Math.floor(x + block * 0.5));
+                            const alpha = srcData[(sampleY * width + sampleX) * 4 + 3];
+
+                            if (alpha > 110) {
+                                ctx.fillRect(x, y, block, block);
+                            }
+                        }
+                    }
+
+                    await sleep(STEP_MS);
+                }
+
+                if (!isCancelled()) {
+                    ch.textContent = charText;
+                }
+            });
+
+            await Promise.all(tasks);
+        }
+    },
+
+    blog: {
+        finalFont: "'Times New Roman', Times, Georgia, serif",
+        async enter({ chars, finalFont, isCancelled, sleep }) {
+            chars.forEach((ch) => {
+                ch.style.fontFamily = finalFont;
+                const w = ch.offsetWidth;
+                const h = ch.offsetHeight;
+                ch.style.width = `${w}px`;
+                ch.style.height = `${h}px`;
+            });
+
+            const tasks = chars.map(async (ch, idx) => {
+                await sleep(idx * 24);
+                if (isCancelled()) return;
+
+                if (ch.textContent === ' ') return;
+
+                ch.style.transition = 'none';
+                ch.style.transformOrigin = 'center center';
+                ch.style.transform = 'scaleX(10) scaleY(0.55)';
+
+                void ch.offsetWidth;
+
+                if (isCancelled()) return;
+                ch.style.transition = 'transform 620ms cubic-bezier(0.22, 1.85, 0.36, 1)';
+                ch.style.transform = 'scaleX(1) scaleY(1)';
+            });
+
+            await Promise.all(tasks);
+        }
+    },
+
+    shareables: {
+        finalFont: "'Trebuchet MS', Verdana, sans-serif",
+        async enter({ chars, finalFont, isCancelled, sleep }) {
+            const ROULETTE_STAGES = [
+                {
+                    font: "'UnifrakturMaguntia', serif",
+                    map: (c) => c
+                },
+                {
+                    font: "monospace",
+                    map: (c) => ({
+                        a: 'ᔑ', b: 'ʖ', c: 'ᓵ', d: '↸', e: 'ᒷ', f: '⎓', g: '⊣',
+                        h: '⍑', i: '╎', j: '⋮', k: 'ꖌ', l: 'ꖎ', m: 'ᒲ', n: 'リ',
+                        o: '𝙹', p: '!¡', q: 'ᑑ', r: '∷', s: 'ᓭ', t: 'ℸ', u: '⚍',
+                        v: '⍊', w: '∴', x: '̇/', y: '||', z: '⨅'
+                    }[c.toLowerCase()] || c)
+                },
+                {
+                    font: "sans-serif",
+                    map: (c) => ({
+                        a: '⠁', b: '⠃', c: '⠉', d: '⠙', e: '⠑', f: '⠋', g: '⠛',
+                        h: '⠓', i: '⠊', j: '⠚', k: '⠅', l: '⠇', m: '⠍', n: '⠝',
+                        o: '⠕', p: '⠏', q: '⠟', r: '⠗', s: '⠎', t: '⠞', u: '⠥',
+                        v: '⠧', w: '⠺', x: '⠭', y: '⠽', z: '⠵'
+                    }[c.toLowerCase()] || c)
+                },
+                {
+                    font: "serif",
+                    map: (c) => ({
+                        a: 'ᚨ', b: 'ᛒ', c: 'ᚲ', d: 'ᛞ', e: 'ᛖ', f: 'ᚠ', g: 'ᚷ',
+                        h: 'ᚺ', i: 'ᛁ', j: 'ᛃ', k: 'ᚲ', l: 'ᛚ', m: 'ᛗ', n: 'ᚾ',
+                        o: 'ᛟ', p: 'ᛈ', q: 'ᚲ', r: 'ᚱ', s: 'ᛊ', t: 'ᛏ', u: 'ᚢ',
+                        v: 'ᚹ', w: 'ᚹ', x: 'ᛉ', y: 'ᛇ', z: 'ᛉ'
+                    }[c.toLowerCase()] || c)
+                },
+                {
+                    font: "'Rubik Glitch', cursive",
+                    map: (c) => c
+                },
+                {
+                    font: "sans-serif",
+                    map: (c) => {
+                        const code = c.toUpperCase().charCodeAt(0);
+                        return (code >= 65 && code <= 90)
+                            ? String.fromCodePoint(0x24B6 + (code - 65))
+                            : c;
+                    }
+                },
+                {
+                    font: "monospace",
+                    map: (c) => {
+                        const code = c.charCodeAt(0);
+                        return (code >= 33 && code <= 126)
+                            ? String.fromCodePoint(0xFF01 + (code - 33))
+                            : c;
+                    }
+                }
+                // ts would've been hell to copy one for one, little will they know i used google ai rq just to gather all those fonts, ts sucked
+            ];
+
+            chars.forEach((ch) => {
+                ch.style.fontFamily = finalFont;
+                const w = ch.offsetWidth;
+                const h = ch.offsetHeight;
+                ch.style.width = `${w}px`;
+                ch.style.height = `${h}px`;
+                ch.style.textAlign = 'center';
+            });
+
+            const tasks = chars.map(async (ch, idx) => {
+                const originalChar = ch.textContent;
+                if (originalChar === ' ') return;
+
+                await sleep(idx * 28);
+                const totalSteps = 7 + (idx % 4);
+                let stageOffset = (idx * 3) % ROULETTE_STAGES.length;
+
+                for (let step = 0; step < totalSteps; step++) {
+                    if (isCancelled()) return;
+
+                    const stage = ROULETTE_STAGES[(stageOffset + step) % ROULETTE_STAGES.length];
+                    ch.style.fontFamily = stage.font;
+                    ch.textContent = stage.map(originalChar);
+
+                    const stepDelay = step > totalSteps - 3 ? 75 : 45;
+                    await sleep(stepDelay);
+                }
+
+                if (!isCancelled()) {
+                    ch.style.fontFamily = finalFont;
+                    ch.textContent = originalChar;
+                }
+            });
+
+            await Promise.all(tasks);
+        }
+    },
+
+    ideas: {
+        finalFont: "'VT323', 'Courier New', monospace",
+        _lastId: null,
+        async enter({ link, originalText, finalFont, isCancelled, sleep }) {
+            link.textContent = '';
+            link.style.fontFamily = finalFont;
+            link.style.whiteSpace = 'nowrap';
+
+            const cursor = document.createElement('span');
+            cursor.className = 'menu-cursor';
+
+            let current = '';
+
+            const render = (flash = false) => {
+                link.textContent = '';
+                if (flash) {
+                    const span = document.createElement('span');
+                    span.className = 'menu-autocorrect-flash';
+                    span.textContent = current;
+                    link.appendChild(span);
+                } else {
+                    link.appendChild(document.createTextNode(current));
+                }
+                link.appendChild(cursor);
+            };
+
+            const typeStr = async (str, minMs = 38, maxMs = 75) => {
+                for (const ch of str) {
+                    if (isCancelled()) return;
+                    current += ch;
+                    render();
+                    await sleep(minMs + Math.floor(Math.random() * (maxMs - minMs)));
+                }
+            };
+
+            const backspaceChars = async (count, delayMs = 55) => {
+                for (let i = 0; i < count; i++) {
+                    if (isCancelled() || current.length === 0) return;
+                    current = current.slice(0, -1);
+                    render();
+                    await sleep(delayMs);
+                }
+            };
+
+            const backspaceWords = async (delayMs = 110) => {
+                while (current.length > 0) {
+                    if (isCancelled()) return;
+                    current = current.replace(/\s+$/, '');
+                    const lastSpace = current.lastIndexOf(' ');
+                    current = lastSpace === -1 ? '' : current.slice(0, lastSpace + 1);
+                    render();
+                    await sleep(delayMs);
+                }
+            };
+
+            const autocorrectTo = async (replacement) => {
+                if (isCancelled()) return;
+                current = replacement;
+                render(true);
+            };
+
+            const scenarios = [
+                // --- we all had these ---
+                {
+                    id: 'typo_iedas',
+                    run: async () => {
+                        await typeStr('My Iedas', 45, 75);
+                        await sleep(220);
+                        await backspaceChars(4, 55);
+                        await sleep(80);
+                        await typeStr('deas', 45, 75);
+                    }
+                },
+                {
+                    id: 'typo_caps_lock',
+                    run: async () => {
+                        await typeStr('mY iDEAS', 45, 75);
+                        await sleep(340);
+                        await backspaceChars(8, 35);
+                        await sleep(110);
+                        await typeStr('My Ideas', 45, 75);
+                    }
+                },
+                {
+                    id: 'typo_ideaz',
+                    run: async () => {
+                        await typeStr('My Ideaz', 45, 75);
+                        await sleep(190);
+                        await backspaceChars(1, 60);
+                        await sleep(70);
+                        await typeStr('s', 50, 80);
+                    }
+                },
+                {
+                    id: 'typo_ny_ideas',
+                    run: async () => {
+                        await typeStr('Ny Ideas', 45, 75);
+                        await sleep(260);
+                        await backspaceChars(8, 40);
+                        await sleep(90);
+                        await typeStr('My Ideas', 45, 75);
+                    }
+                },
+                {
+                    id: 'typo_double_space',
+                    run: async () => {
+                        await typeStr('My   Ide', 45, 75);
+                        await sleep(810);
+                        await backspaceChars(5, 50);
+                        await sleep(80);
+                        await typeStr('Ideas', 45, 75);
+                    }
+                },
+                {
+                    id: 'typo_missed_m',
+                    run: async () => {
+                        await typeStr('y Ideas', 45, 75);
+                        await sleep(230);
+                        await backspaceChars(9, 40);
+                        await sleep(90);
+                        await typeStr('My Ideas', 45, 75);
+                    }
+                },
+                {
+                    id: 'typo_ideas_swapped',
+                    run: async () => {
+                        await typeStr('My idaes', 45, 75);
+                        await sleep(510);
+                        await backspaceChars(3, 50);
+                        await sleep(75);
+                        await typeStr('eas', 45, 75);
+                    }
+                },
+
+                // --- the actually funny stuff ---
+                {
+                    id: 'gag_idiot_ide',
+                    run: async () => {
+                        await typeStr('My idiot ide', 45, 75);
+                        await sleep(450);
+                        await backspaceChars(9, 95);
+                        await sleep(120);
+                        await typeStr('ideas', 45, 75);
+                    }
+                },
+                {
+                    id: 'gag_by_ideas',
+                    run: async () => {
+                        await typeStr('By ideas', 45, 75);
+                        await sleep(1500);
+                        await backspaceChars(8, 18);
+                        await sleep(60);
+                        await typeStr('My ideas', 16, 28);
+                    }
+                },
+                {
+                    id: 'gag_what_other_options',
+                    run: async () => {
+                        await typeStr('Bro what other options can i even type in here bruh', 26, 48);
+                        await sleep(550);
+                        await autocorrectTo('Oh right');
+                        await sleep(550);
+                        await backspaceWords(8);
+                        await sleep(120);
+                        await typeStr('My ideas', 42, 70);
+                    }
+                },
+                {
+                    id: 'gag_ideations_fight',
+                    run: async () => {
+                        await typeStr('My idea', 45, 75);
+                        await sleep(220);
+                        await autocorrectTo('My ideations');
+                        await sleep(420);
+                        await backspaceChars(5, 50);
+                        await sleep(720);
+                        await autocorrectTo('My ideations');
+                        await sleep(420);
+                        await backspaceChars(6, 50);
+                        await sleep(1560);
+                        await typeStr('es', 55, 85);
+                    }
+                },
+                {
+                    id: 'gag_must_see',
+                    run: async () => {
+                        await typeStr('My eye is shut and I must see', 32, 58);
+                        await sleep(320);
+                        await autocorrectTo('My ideas');
+                    }
+                },
+                {
+                    id: 'gag_dyslexia',
+                    run: async () => {
+                        await typeStr('My ideaoisesysea', 35, 65);
+                        await sleep(340);
+                        await autocorrectTo('My dyslexia');
+                    }
+                },
+                {
+                    id: 'gag_grievances',
+                    run: async () => {
+                        await typeStr('My grievances', 48, 80);
+                    }
+                },
+                {
+                    id: 'gag_pet_rat',
+                    run: async () => {
+                        await typeStr('My pet rat is the main creative lead and it sucks at its job', 24, 44);
+                        await sleep(380);
+                        await autocorrectTo('My ideas');
+                    }
+                },
+                {
+                    id: 'gag_thy_ideations',
+                    run: async () => {
+                        await typeStr('Thy ideations', 45, 75);
+                        await sleep(320);
+                        await autocorrectTo('My ideas');
+                    }
+                },
+                {
+                    id: 'gag_ikea',
+                    run: async () => {
+                        await typeStr('My ideas', 45, 75);
+                        await sleep(1300);
+                        await autocorrectTo('My IKEA');
+                    }
+                },
+                {
+                    id: 'gag_baked_beans',
+                    run: async () => {
+                        await typeStr('A single can of baked beans', 34, 58);
+                        await sleep(420);
+                        await backspaceWords(85);
+                        await sleep(100);
+                        await typeStr('My ideas', 45, 70);
+                    }
+                },
+                {
+                    id: 'gag_sleep_deprived',
+                    run: async () => {
+                        await typeStr('My 3am hallucinations', 38, 66);
+                        await sleep(350);
+                        await autocorrectTo('My ideas');
+                    }
+                },
+                {
+                    id: 'gag_empty_head',
+                    run: async () => {
+                        await typeStr('Error 418: im an ideapot', 32, 55);
+                        await sleep(380);
+                        await autocorrectTo('My ideas');
+                    }
+                },
+                {
+                    id: 'gag_cozy_chaos',
+                    run: async () => {
+                        await typeStr('Seven half-finished tabs and a dream', 30, 52);
+                        await sleep(400);
+                        await autocorrectTo('My ideas');
+                    }
+                },
+                {
+                    id: 'gag_spellcheck_panic',
+                    run: async () => {
+                        await typeStr('My idesaa', 42, 70);
+                        await sleep(660);
+                        await autocorrectTo('My ideas');
+                    }
+                },
+
+                // the one and only beloved one
+                {
+                    id: 'just_mommyka',
+                    run: async () => {
+                        await typeStr('Just Monika.', 42, 70);
+                        await sleep(1060);
+                        await autocorrectTo('Hell yea');
+                        await sleep(460);
+                        await autocorrectTo('Just Ideas');
+
+                    }
+                }
+            ];
+
+            // unseen scripts get weight 1.0; seen scripts drop to 1 / (1 + seenCount * 4)
+            const MEMORY_KEY = 'ideas_scenario_seen_counts';
+            let seenCounts = {};
+            try {
+                seenCounts = JSON.parse(localStorage.getItem(MEMORY_KEY) || '{}');
+            } catch (_) {
+                seenCounts = {};
+            }
+
+            const weightedPool = scenarios.map((item) => {
+                const count = seenCounts[item.id] || 0;
+                const isLast = item.id === this._lastId;
+                const weight = isLast ? 0.02 : 1 / (1 + count * 4);
+                return { item, weight };
+            });
+
+            const totalWeight = weightedPool.reduce((sum, entry) => sum + entry.weight, 0);
+            let roll = Math.random() * totalWeight;
+            let chosen = weightedPool[0].item;
+            for (const entry of weightedPool) {
+                roll -= entry.weight;
+                if (roll <= 0) {
+                    chosen = entry.item;
+                    break;
+                }
+            }
+
+            this._lastId = chosen.id;
+            seenCounts[chosen.id] = (seenCounts[chosen.id] || 0) + 1;
+            try {
+                localStorage.setItem(MEMORY_KEY, JSON.stringify(seenCounts));
+            } catch (_) {
+            }
+
+            render();
+            await chosen.run();
+        }
+    },
+
+    social: {
+        finalFont: "Impact, 'Arial Narrow Bold', sans-serif",
+        async enter({ chars, finalFont, isCancelled, sleep }) {
+            chars.forEach((ch) => {
+                const dx = (Math.random() - 0.5) * 176;
+                const dy = (Math.random() - 0.5) * 172;
+                const rot = (Math.random() - 0.5) * 45;
+                ch.style.transition = 'none';
+                ch.style.fontFamily = finalFont;
+                ch.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px) rotate(${rot.toFixed(1)}deg)`;
+            });
+
+            await sleep(40);
+
+            for (let i = 0; i < chars.length; i++) {
+                if (isCancelled()) return;
+                const ch = chars[i];
+                ch.style.transition = 'transform 160ms cubic-bezier(0.2, 1.35, 0.4, 1)';
+                ch.style.transform = 'translate(0px, 0px) rotate(0deg)';
+                await sleep(24);
+            }
+        }
+    }
+};
+
+function splitLinkIntoChars(link, text) {
+    link.textContent = '';
+    link.setAttribute('aria-label', text);
+
+    return [...text].map((char) => {
+        const span = document.createElement('span');
+        span.className = 'menu-char';
+        span.setAttribute('aria-hidden', 'true');
+        span.textContent = char;
+        link.appendChild(span);
+        return span;
+    });
+}
+
+(function initSelectionHover() {
+    document.querySelectorAll('.top-center-content > p').forEach((item) => {
+        const rotation = Math.random() * 24 - 12;
+        item.style.setProperty('--hover-tilt', `${rotation}deg`);
+
+        const link = item.querySelector('a');
+        if (!link) return;
+
+        const originalText = link.textContent.trim();
+        const lookupText = `${link.getAttribute('href') || ''} ${originalText}`;
+        const key = resolveAccentKey(lookupText);
+
+        let chars = splitLinkIntoChars(link, originalText);
+        let runToken = 0;
+
+        const lockHitbox = () => {
+            item.style.minWidth = `${item.offsetWidth}px`;
+            item.style.minHeight = `${item.offsetHeight}px`;
+        };
+        lockHitbox();
+        window.addEventListener('resize', lockHitbox);
+
+        if (key) {
+            const hoverHex = PAGE_ACCENTS[key];
+            item.style.setProperty('--item-hover-color', hoverHex);
+        }
+
+        item.addEventListener('mouseenter', () => {
+            if (key) applyAccentTheme(PAGE_ACCENTS[key]);
+
+            runToken += 1;
+            const currentToken = runToken;
+            const isCancelled = () => currentToken !== runToken;
+            const sleep = (ms) => new Promise((r) => window.setTimeout(r, ms));
+
+            chars = splitLinkIntoChars(link, originalText);
+            link.style.fontFamily = '';
+
+            const procedure = key ? MENU_FONT_PROCEDURES[key] : null;
+            if (procedure) {
+                procedure.enter({
+                    link,
+                    chars,
+                    originalText,
+                    finalFont: procedure.finalFont,
+                    isCancelled,
+                    sleep
+                });
+            }
+        });
+
+        item.addEventListener('mouseleave', () => {
+            resetAccentTheme();
+
+            runToken += 1;
+            link.style.fontFamily = '';
+            chars = splitLinkIntoChars(link, originalText);
+        });
+    });
+})();
+
+// a lil easter eggs wont hurt nobody
+(async function initTitleEyeEasterEgg() {
+    const titleEye = document.querySelector('h1 .emoji-wrapper');
+    if (!titleEye) return;
+
+    const visual = titleEye.querySelector('.custom-emoji');
+    const tooltip = titleEye.querySelector('.emoji-tooltip');
+    if (!visual) return;
+
+    const DEFAULT_NAME = 'happy';
+    const HOVER_NAME = 'question';
+    const BLUSH_OVERLAY = 'blush_3.gif';
+    const BLUSH_DURATION_MS = 3000;
+    const RAINBOW_THRESHOLD = 100;
+
+    let clickCount = 0;
+    let rainbowHue = 0;
+    let isHovered = false;
+    let isBlushing = false;
+    let blushTimer = null;
+
+    const blushImg = document.createElement('img');
+    blushImg.src = `img/emoji/${BLUSH_OVERLAY}`;
+    blushImg.alt = '';
+    blushImg.draggable = false;
+    blushImg.setAttribute('aria-hidden', 'true');
+    blushImg.className = 'blush-overlay';
+    blushImg.hidden = true;
+    titleEye.appendChild(blushImg);
+
+    const spriteTracks = {
+        happy: await decodeGifFrames('img/emoji/happy.gif'),
+        question: await decodeGifFrames('img/emoji/question.gif'),
+        blush_3: await decodeGifFrames('img/emoji/blush_3.gif')
+    };
+
+    let frameIndex = 0;
+    let lastFrameTime = performance.now();
+
+    function getBaseTrack() {
+        const name = (isHovered && !isBlushing) ? HOVER_NAME : DEFAULT_NAME;
+        return spriteTracks[name];
+    }
+
+    function applyCurrentFrame() {
+        const baseTrack = getBaseTrack();
+        const baseFrame = baseTrack[frameIndex % baseTrack.length];
+
+        visual.style.webkitMaskImage = `url("${baseFrame.url}")`;
+        visual.style.maskImage = `url("${baseFrame.url}")`;
+
+        if (isBlushing) {
+            const b3 = spriteTracks.blush_3[frameIndex % spriteTracks.blush_3.length];
+            blushImg.src = b3.url;
+        }
+    }
+
+    function syncEyeExpression() {
+        blushImg.hidden = !isBlushing;
+
+        if (tooltip) {
+            const baseName = (isHovered && !isBlushing) ? HOVER_NAME : DEFAULT_NAME;
+            tooltip.textContent = isBlushing ? ':blush:' : `:${baseName}:`;
+        }
+
+        applyCurrentFrame();
+    }
+
+    function syncLoop(now) {
+        const baseTrack = getBaseTrack();
+        const currentDelay = baseTrack[frameIndex % baseTrack.length].durationMs;
+
+        if (now - lastFrameTime >= currentDelay) {
+            lastFrameTime = now;
+            frameIndex += 1;
+            applyCurrentFrame();
+        }
+
+        requestAnimationFrame(syncLoop);
+    }
+
+    requestAnimationFrame(syncLoop);
+
+    titleEye.addEventListener('mouseenter', () => {
+        isHovered = true;
+        syncEyeExpression();
+    });
+
+    titleEye.addEventListener('mouseleave', () => {
+        isHovered = false;
+        syncEyeExpression();
+    });
+
+    function startRainbowLoop() {
+        if (isRainbowMode) return;
+        isRainbowMode = true;
+
+        function tick() {
+            rainbowHue = (rainbowHue + 2.5) % 360;
+            const perceptualRainbow = `oklch(78% 0.16 ${rainbowHue.toFixed(1)}deg)`;
+            const mutedRainbow = `oklch(55% 0.12 ${rainbowHue.toFixed(1)}deg)`;
+
+            const root = document.documentElement;
+            root.style.setProperty('--accent', perceptualRainbow);
+            root.style.setProperty('--accent-muted', mutedRainbow);
+
+            requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+    }
+
+    function spawnFloatingHearts(originRect) {
+        const count = 3 + Math.floor(Math.random() * 3);
+
+        for (let i = 0; i < count; i++) {
+            const colorTag = isRainbowMode ? '#accent' : '#ff5c8a';
+            const scale = (0.7 + Math.random() * 0.45).toFixed(2);
+            const heartNode = createEmojiNode(`:heart*${scale}${colorTag}:`, 'heart', `*${scale}${colorTag}`);
+
+            heartNode.classList.add('floating-title-heart');
+
+            const startX = originRect.left + originRect.width * (0.2 + Math.random() * 0.6);
+            const startY = originRect.top + originRect.height * (0.2 + Math.random() * 0.4);
+            const driftX = (Math.random() - 0.5) * 65;
+            const driftY = -(40 + Math.random() * 45);
+            const wiggleDir = Math.random() < 0.5 ? 1 : -1;
+            const wiggleAmp = (10 + Math.random() * 12) * wiggleDir;
+            const tiltAmp = (18 + Math.random() * 18) * wiggleDir;
+
+            heartNode.style.left = `${startX}px`;
+            heartNode.style.top = `${startY}px`;
+            heartNode.style.setProperty('--drift-x', `${driftX.toFixed(1)}px`);
+            heartNode.style.setProperty('--drift-y', `${driftY.toFixed(1)}px`);
+            heartNode.style.setProperty('--wiggle-x', `${wiggleAmp.toFixed(1)}px`);
+            heartNode.style.setProperty('--wiggle-rot', `${tiltAmp.toFixed(1)}deg`);
+
+            document.body.appendChild(heartNode);
+            window.setTimeout(() => heartNode.remove(), 520);
+        }
+    }
+
+    titleEye.addEventListener('click', (e) => {
+        e.stopPropagation();
+        clickCount += 1;
+
+        if (clickCount >= RAINBOW_THRESHOLD && !isRainbowMode) {
+            startRainbowLoop();
+        }
+
+        isBlushing = true;
+        syncEyeExpression();
+        clearTimeout(blushTimer);
+        blushTimer = window.setTimeout(() => {
+            isBlushing = false;
+            syncEyeExpression();
+        }, BLUSH_DURATION_MS);
+
+        titleEye.classList.remove('is-clicked');
+        void titleEye.offsetWidth;
+        titleEye.classList.add('is-clicked');
+
+        spawnFloatingHearts(titleEye.getBoundingClientRect());
+    });
+})();
+
+// 5-minute idle creeper
+// enjoy absolute cinema, nerds
+(function initIdleBadOverlay() {
+    const IDLE_DELAY_MS = 5 * 60 * 1000; // 5 mins in case you forgor dummy
+    const FADE_IN_DURATION = '10s';
+    const FADE_OUT_DURATION = '0.6s';
+
+    const overlay = document.createElement('img');
+    overlay.src = 'img/bad.gif';
+    overlay.alt = '';
+    overlay.draggable = false;
+    overlay.setAttribute('aria-hidden', 'true');
+    overlay.className = 'idle-bad-overlay';
+    document.body.appendChild(overlay);
+
+    let idleTimer = null;
+    let isIdle = false;
+
+    function triggerIdleCreep() {
+        isIdle = true;
+        overlay.style.transitionDuration = FADE_IN_DURATION;
+        overlay.classList.add('is-active');
+    }
+
+    function resetIdleTimer() {
+        if (isIdle) {
+            isIdle = false;
+            overlay.style.transitionDuration = FADE_OUT_DURATION;
+            overlay.classList.remove('is-active');
+        }
+
+        clearTimeout(idleTimer);
+        idleTimer = window.setTimeout(triggerIdleCreep, IDLE_DELAY_MS);
+    }
+
+    const ACTIVITY_EVENTS = ['pointermove', 'pointerdown', 'keydown', 'wheel', 'touchstart'];
+    ACTIVITY_EVENTS.forEach((evt) => {
+        window.addEventListener(evt, resetIdleTimer, { passive: true });
+    });
+
+    resetIdleTimer();
+})();
+
+// sad reality: this file hit 2111 lines just for the main menu, v1.1.0. wtf. 
+// now im gonna need to split it up for other pages bruh
+
+// util
+async function decodeGifFrames(url) {
+    const res = await fetch(url);
+    const buffer = await res.arrayBuffer();
+
+    if (!('ImageDecoder' in window)) {
+        return [{ url, durationMs: 100 }];
+    }
+
+    const decoder = new ImageDecoder({ data: buffer, type: 'image/gif' });
+    await decoder.tracks.ready;
+    const frameCount = decoder.tracks.selectedTrack.frameCount;
+    const frames = [];
+
+    const canvas = document.createElement('canvas');
+    const ctx = canvas.getContext('2d');
+
+    for (let i = 0; i < frameCount; i++) {
+        const { image } = await decoder.decode({ frameIndex: i });
+        canvas.width = image.displayWidth;
+        canvas.height = image.displayHeight;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(image, 0, 0);
+
+        frames.push({
+            url: canvas.toDataURL('image/png'),
+            durationMs: Math.max(20, (image.duration || 100000) / 1000)
+        });
+        image.close();
+    }
+
+    decoder.close();
+    return frames;
+}
