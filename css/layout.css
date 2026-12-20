@@ -5,23 +5,41 @@
 
 body {
     display: grid;
-    grid-template-columns: 1fr minmax(0, 750px) 1fr;
-    height: 100vh;
+    /* add 16px minimum side padding on tiny screens, clamp to 750px max */
+    grid-template-columns: minmax(16px, 1fr) minmax(0, 750px) minmax(16px, 1fr);
+    /* add 24px minimum top/bottom padding on mobile, clamp to 500px max */
+    grid-template-rows: minmax(24px, 1fr) minmax(0, 750px) minmax(24px, 1fr);
+    height: 100dvh;
     overflow: hidden;
 }
 
 .main-container {
+    grid-column: 2;
+    grid-row: 2;
+    min-height: 0;
+    margin: 0;
+
     position: relative;
     display: flex;
     flex-direction: column;
-    margin: 24px 0;
     border: 2px solid color-mix(in srgb, var(--foreground) 100%, transparent);
     overflow: hidden;
+}
+
+.left-zone {
+    grid-column: 1;
+    grid-row: 1 / -1;
+}
+
+.right-zone {
+    grid-column: 3;
+    grid-row: 2;
 }
 
 .main-container::before {
     content: "";
     position: absolute;
+    z-index: 2;
 
     /* distance from main-container (negative = outside, positive = inside) */
     inset: 8px;
@@ -198,4 +216,12 @@ custom-emoji {
 .pin-bottom {
     position: absolute;
     bottom: 0;
+}
+
+.copyright-notice {
+    text-align: right;
+    right: 12px;
+    bottom: 8px;
+    z-index: 3;
+    pointer-events: none;
 }

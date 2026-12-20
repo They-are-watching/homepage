@@ -1,12 +1,21 @@
+@import url('https://googleapis.com?family=Press+Start+2P&family=Rubik+Glitch&family=Silkscreen:wght@400;700&family=UnifrakturMaguntia&display=swap');
+
+.menu-char canvas.pixel-char-canvas {
+    display: inline-block;
+    vertical-align: baseline;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
 :root,
 [data-theme="dark"] {
     color-scheme: dark;
     --background: #0e0e0e;
     --foreground: #e1e1e1;
     --surface: #1c1c1c;
-    --accent: #ffd447;
-    --accent-muted: #e0a119;
+    --accent: #f3e7c0;
+        --accent-muted: #b1a792;
     --absolute-back: #000000;
+    --opposite-accent: #cfcecd;
 }
 
 @media (prefers-color-scheme: light) {
@@ -15,9 +24,10 @@
         --background: #e1e1e1;
         --foreground: #0e0e0e;
         --surface: #ffffff;
-        --accent: #f8bb15;
-        --accent-muted: #d87410;
+        --accent: #cfcecd;
+            --accent-muted: #979797;
         --absolute-back: #FFFFFF;
+        --opposite-accent: #f3e7c0;
     }
 }
 
@@ -26,9 +36,10 @@
     --background: #e1e1e1;
     --foreground: #0e0e0e;
     --surface: #ffffff;
-    --accent: #f8bb15;
-    --accent-muted: #d87410;
+    --accent: #cfcecd;
+        --accent-muted: #979797;
     --absolute-back: #FFFFFF;
+    --opposite-accent: #f3e7c0;
 }
 
 body,
@@ -128,17 +139,18 @@ textarea {
     width: 1em;
     pointer-events: none;
     image-rendering: pixelated;
+    object-fit: contain;
 }
 
 .custom-emoji.is-masked {
+    display: inline-block;
     background-color: var(--emoji-color, currentColor);
-    -webkit-mask-position: center;
     -webkit-mask-size: contain;
-    -webkit-mask-repeat: no-repeat;
-    mask-position: center;
     mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
     mask-repeat: no-repeat;
-    transition: background-color 0.25s ease;
+    -webkit-mask-position: center;
+        mask-position: center;
 }
 
 .custom-emoji.static {
@@ -159,7 +171,7 @@ textarea {
     user-select: none;
     opacity: 0;
     transition: opacity 0.15s ease, transform 0.15s ease;
-    z-index: 9999;
+    z-index: 9990;
     background: var(--surface);
     color: var(--accent);
     border: 1px solid var(--foreground);
@@ -216,7 +228,7 @@ a:active {
 }
 
 .muted {
-    color: #1c1c1c;
+    color: color-mix(in srgb, var(--foreground) 35%, transparent);
 }
 
 /* better border look */
@@ -283,6 +295,7 @@ a:active {
     opacity: 1;
     transform: translate(-50%, -50%) rotate(var(--start-rotation));
     animation: main-shadow-square-spin 2.4s steps(12, end) var(--rotation-delay) infinite;
+    transition: background-color 0.25s ease;
 }
 
 @keyframes main-shadow-square-spin {
@@ -298,7 +311,7 @@ a:active {
 .main-tile-layer {
     position: absolute;
     inset: -35%;
-    z-index: 0;
+    z-index: -10;
     overflow: hidden;
     pointer-events: none;
     transform: rotate(var(--main-tile-angle));
@@ -339,6 +352,164 @@ a:active {
     z-index: 1;
 }
 
+.dont {
+    color: #000000;
+    z-index: 0;
+}
+
+.top-center-content>p,
+.top-center-content>p a:link,
+.top-center-content>p a:visited {
+    color: var(--foreground);
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.top-center-content>p:hover,
+.top-center-content>p:hover a {
+    color: var(--item-hover-color, var(--accent));
+}
+
+/* emoji gotta look extra clickable */
+h1 .emoji-wrapper {
+    cursor: pointer;
+    transition: transform 0.12s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+h1 .emoji-wrapper:active,
+h1 .emoji-wrapper.is-clicked {
+    transform: translateY(5px) scale(0.86);
+}
+
+.floating-title-heart {
+    position: fixed;
+    z-index: 9999;
+    pointer-events: none;
+    animation: title-heart-squiggle 500ms ease-out forwards;
+}
+
+h1 .emoji-wrapper .blush-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    image-rendering: pixelated;
+    pointer-events: none;
+    z-index: 2;
+}
+
+@keyframes title-heart-squiggle {
+    0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) rotate(0deg) scale(0.65);
+    }
+
+    25% {
+        opacity: 1;
+        transform: translate(calc(-50% + var(--drift-x) * 0.25 + var(--wiggle-x)),
+                calc(-50% + var(--drift-y) * 0.3)) rotate(var(--wiggle-rot)) scale(0.85);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(calc(-50% + var(--drift-x) * 0.55 - var(--wiggle-x) * 0.85),
+                calc(-50% + var(--drift-y) * 0.6)) rotate(calc(var(--wiggle-rot) * -0.9)) scale(1);
+    }
+
+    75% {
+        opacity: 0.85;
+        transform: translate(calc(-50% + var(--drift-x) * 0.8 + var(--wiggle-x) * 0.6),
+                calc(-50% + var(--drift-y) * 0.85)) rotate(calc(var(--wiggle-rot) * 0.7)) scale(1.05);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--drift-x)),
+                calc(-50% + var(--drift-y))) rotate(calc(var(--wiggle-rot) * -0.4)) scale(1.1);
+    }
+}
+
+.idle-bad-overlay {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    image-rendering: pixelated;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 60s linear;
+}
+
+.idle-bad-overlay.is-active {
+    opacity: 1;
+}
+
+/* sick asf menu option effects :D */
+.top-center-content>p a {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.top-center-content>p a:hover {
+    text-decoration: none;
+}
+
+.menu-char {
+    display: inline-block;
+    white-space: pre;
+    vertical-align: baseline;
+}
+
+.menu-char canvas.pixel-char-canvas {
+    display: block;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+}
+
+.menu-cursor {
+    display: inline-block;
+    width: 0.6ch;
+    height: 1em;
+    background-color: currentColor;
+    vertical-align: -0.12em;
+    margin-left: 2px;
+    animation: menu-cursor-blink 0.55s steps(2, start) infinite;
+}
+
+.top-center-content>p {
+    min-height: 1.4em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes menu-cursor-blink {
+    to {
+        opacity: 0;
+    }
+}
+
+.menu-autocorrect-flash {
+    background-color: color-mix(in srgb, var(--accent) 35%, transparent);
+    border-radius: 2px;
+    padding: 0 2px;
+    animation: menu-autocorrect-pop 320ms ease-out forwards;
+}
+
+@keyframes menu-autocorrect-pop {
+    0% {
+        background-color: color-mix(in srgb, var(--accent) 65%, transparent);
+    }
+
+    100% {
+        background-color: transparent;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .main-border-line {
         animation: none;
@@ -358,5 +529,12 @@ a:active {
 
     .main-tile {
         transition: none;
+    }
+
+    .menu-char {
+        transition: none !important;
+        animation: none !important;
+        filter: none !important;
+        transform: none !important;
     }
 }
